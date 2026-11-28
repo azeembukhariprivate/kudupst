@@ -1,0 +1,583 @@
+Something went wrong:\n\n{0}	Etwas ist schiefgelaufen:\n\n{0}
+Azeem Bukhari	Azeem Bukhari
+less than a second	weniger als eine Sekunde
+{0} h {1} min	{0} Std. {1} Min.
+{0} min {1} s	{0} Min. {1} Sek.
+This email file is too big to open (over 300 MB).	Diese E-Mail-Datei ist zu groß zum Öffnen (über 300 MB).
+"{0}" was open last time but isn't there now, so it was left out.	„{0}“ war letztes Mal geöffnet, ist aber jetzt nicht da und wurde daher ausgelassen.
+{0} files open last time aren't there now, so they were left out: {1}	{0} Dateien, die letztes Mal geöffnet waren, sind jetzt nicht da und wurden daher ausgelassen: {1}
+Theme	Design
+Recent	Zuletzt verwendet
+Outlook data file	Outlook-Datendatei
+Outlook offline data file	Outlook-Offline-Datendatei
+Outlook email	Outlook-E-Mail
+Email message	E-Mail-Nachricht
+Open with KUDUPST	Mit KUDUPST öffnen
+Missing theme resource {0}	Missing theme resource {0}
+Light	Hell
+Styles	Styles
+Dark	Dunkel
+Application	Application
+,PREF	,PREF
+WORK	WORK
+HOME	HOME
+POSTAL	POSTAL
+Contact group members:\n{0}	Contact group members:\n{0}
+Title	Title
+First Name	First Name
+Middle Name	Middle Name
+Last Name	Last Name
+Suffix	Suffix
+Nickname	Spitzname
+Company	Firma
+Department	Abteilung
+Job Title	Job Title
+Office Location	Office Location
+Manager's Name	Manager's Name
+Assistant's Name	Assistant's Name
+Business Street	Business Street
+Business City	Business City
+Business State	Business State
+Business Postal Code	Business Postal Code
+Business Country/Region	Business Country/Region
+Home Street	Home Street
+Home City	Home City
+Home State	Home State
+Home Postal Code	Home Postal Code
+Home Country/Region	Home Country/Region
+Other Street	Other Street
+Other City	Other City
+Other State	Other State
+Other Postal Code	Other Postal Code
+Other Country/Region	Other Country/Region
+Assistant's Phone	Assistant's Phone
+Business Fax	Business Fax
+Business Phone	Business Phone
+Business Phone 2	Business Phone 2
+Car Phone	Car Phone
+Company Main Phone	Company Main Phone
+Home Fax	Home Fax
+Home Phone	Home Phone
+Home Phone 2	Home Phone 2
+Mobile Phone	Mobile Phone
+Other Phone	Other Phone
+Pager	Pager
+Primary Phone	Primary Phone
+E-mail Address	E-mail Address
+E-mail Display Name	E-mail Display Name
+E-mail 2 Address	E-mail 2 Address
+E-mail 2 Display Name	E-mail 2 Display Name
+E-mail 3 Address	E-mail 3 Address
+E-mail 3 Display Name	E-mail 3 Display Name
+Anniversary	Jahrestag
+Birthday	Geburtstag
+Spouse	Spouse
+Web Page	Web Page
+Personal Web Page	Personal Web Page
+Categories	Kategorien
+Notes	Notizen
+Contact group members: {0}	Contact group members: {0}
+Work	Arbeit
+Business	Geschäftlich
+Home	Privat
+Other	Sonstiges
+{0} Street	{0} Street
+{0} City	{0} City
+{0} State	{0} State
+{0} Postal Code	{0} Postal Code
+E-mail{0} Address	E-mail{0} Address
+E-mail{0} Display Name	E-mail{0} Display Name
+EXDATE{0}	EXDATE{0}
+TRANSPARENT	TRANSPARENT
+OPAQUE	OPAQUE
+FREE	FREE
+TENTATIVE	TENTATIVE
+OOF	OOF
+WORKINGELSEWHERE	WORKINGELSEWHERE
+BUSY	BUSY
+PRIVATE	PRIVATE
+CONFIDENTIAL	CONFIDENTIAL
+PUBLIC	PUBLIC
+OPT-PARTICIPANT	OPT-PARTICIPANT
+NON-PARTICIPANT	NON-PARTICIPANT
+REQ-PARTICIPANT	REQ-PARTICIPANT
+ACCEPTED	ACCEPTED
+DECLINED	DECLINED
+NEEDS-ACTION	NEEDS-ACTION
+Reminder	Erinnerung
+mailto:{0}	mailto:{0}
+Time zone	Zeitzone
+PDF is saved by the app window.	PDF is saved by the app window.
+{0}.eml	{0}.eml
+Folder	Ordner
+Date	Datum
+From	Von
+From address	Absenderadresse
+To	Nach
+Cc	Cc
+Subject	Betreff
+Size (KB)	Größe (KB)
+Attachments	Anhänge
+Read	Gelesen
+Type	Typ
+Yes	Ja
+No	Nein
+Exported items	Exported items
+{0}.unfinished	{0}.unfinished
+(no subject)	(kein Betreff)
+Free	Frei
+Tentative	Mit Vorbehalt
+Away	Abwesend
+Working elsewhere	Woanders tätig
+Busy	Gebucht
+Organiser	Organisator
+Accepted	Angenommen
+Declined	Abgelehnt
+No reply	Keine Antwort
+Optional	Optional
+Room or equipment	Raum oder Ausstattung
+Required	Erforderlich
+Sunday	Sonntag
+Monday	Montag
+Tuesday	Dienstag
+Wednesday	Mittwoch
+Thursday	Donnerstag
+Friday	Freitag
+Saturday	Samstag
+{0} and {1}	{0} und {1}
+Every {0}	Every {0}
+Every {0} {1}	Every {0} {1}
+first	first
+Every weekday	Every weekday
+Every {0} weeks on {1}	Every {0} weeks on {1}
+{1} on day {0}	{1} on day {0}
+{3} on the {0} {1} of {2}	{3} on the {0} {1} of {2}
+{2} on the {0} {1}	{2} on the {0} {1}
+{1} on the last day of {0}	{1} on the last day of {0}
+{0} on the last day	{0} on the last day
+Repeats	Wiederholt sich
+, once	, once
+, {0} times	, {0} times
+, until {0}	, until {0}
+The repeat details are damaged.	Die Angaben zur Wiederholung sind beschädigt.
+Mobile	Mobil
+Business 2	Geschäftlich 2
+Home 2	Privat 2
+Business fax	Fax geschäftlich
+Home fax	Fax privat
+Car	Auto
+Primary	Haupttelefon
+Company main	Firmenzentrale
+Assistant	Assistent
+Keywords	Stichwörter
+Bcc	Bcc
+Sender	Sender
+ddd, dd MMM yyyy HH:mm:ss '+0000'	ddd, dd MMM yyyy HH:mm:ss '+0000'
+References	References
+Importance	Wichtigkeit
+high	high
+low	low
+This is a message in MIME format.	This is a message in MIME format.
+Content-Transfer-Encoding: quoted-printable	Content-Transfer-Encoding: quoted-printable
+Content-Type: message/rfc822	Content-Type: message/rfc822
+Content-Disposition: attachment	Content-Disposition: attachment
+Content-Transfer-Encoding: base64	Content-Transfer-Encoding: base64
+inline	inline
+attachment	attachment
+Content-ID: <	Content-ID: <
+(\\r?\\n[ \\t]*){3,}	(\\r?\\n[ \\t]*){3,}
+default-src 'none'; img-src * data: blob:; style-src * 'unsafe-inline'; font-src * data:; media-src *	default-src 'none'; img-src * data: blob:; style-src * 'unsafe-inline'; font-src * data:; media-src *
+default-src 'none'; img-src data: blob: {0}; style-src 'unsafe-inline' {1}; font-src data:	default-src 'none'; img-src data: blob: {0}; style-src 'unsafe-inline' {1}; font-src data:
+Deleted	Gelöscht
+Found inside the file (it was in {0}).	In der Datei gefunden (es war in {0}).
+Found inside the file.	In der Datei gefunden.
+Only part of it is left: some text, recipients or attachments may be missing.	Nur ein Teil ist übrig: Manche Texte, Empfänger oder Anhänge fehlen vielleicht.
+1 member	1 Mitglied
+{0} members	{0} Mitglieder
+Sent by	Gesendet von
+Sent	Gesendet
+High	Hoch
+Sensitivity	Vertraulichkeit
+Private	Privat
+Confidential	Vertraulich
+" title="Open">	" title="Open">
+Full name	Vollständiger Name
+File as	Speichern unter
+Job title	Position
+Office	Büro
+Profession	Beruf
+Email	E-Mail
+{0} phone	Telefon {0}
+{0} address	Adresse {0}
+Web page	Webseite
+Chat address	Chatadresse
+Partner	Partner
+Manager	Vorgesetzte(r)
+When	Wann
+Where	Wo
+Attendees	Teilnehmer
+None	Keine
+Show as	Anzeigen als
+{0}, all day	{0}, ganztägig
+When it starts	Zu Beginn
+1 week before	1 Woche vorher
+{0} weeks before	{0} Wochen vorher
+1 day before	1 Tag vorher
+{0} days before	{0} Tage vorher
+1 hour before	1 Stunde vorher
+{0} hours before	{0} Stunden vorher
+1 minute before	1 Minute vorher
+{0} minutes before	{0} Minuten vorher
+{0} bytes	{0} Bytes
+Meeting request	Besprechungsanfrage
+Appointment	Termin
+Contact	Kontakt
+Contact group	Kontaktgruppe
+Task	Aufgabe
+Note	Hinweis
+Journal entry	Journaleintrag
+Delivery report	Zustellbericht
+Item	Element
+Received	Empfangen
+Attached email	Angehängte E-Mail
+This isn't an Outlook .msg file.	Das ist keine Outlook-.msg-Datei.
+This .msg file is damaged.	Diese .msg-Datei ist beschädigt.
+This Outlook data file is damaged: an item's contents are unreadable.	Diese Outlook-Datendatei ist beschädigt: Der Inhalt eines Elements ist unlesbar.
+This Outlook data file is damaged: an index inside an item is unreadable.	Diese Outlook-Datendatei ist beschädigt: Ein Index in einem Element ist unlesbar.
+This Outlook data file is damaged: an item's properties are unreadable.	Diese Outlook-Datendatei ist beschädigt: Die Eigenschaften eines Elements sind unlesbar.
+This Outlook data file is damaged: a list of items is unreadable.	Diese Outlook-Datendatei ist beschädigt: Eine Liste von Elementen ist unlesbar.
+A block holds 1 to 8176 bytes.	A block holds 1 to 8176 bytes.
+This item is too big to save in an Outlook data file.	Dieses Element ist zu groß, um es in einer Outlook-Datendatei zu speichern.
+This item has too many parts to save in an Outlook data file.	Dieses Element hat zu viele Teile, um es in einer Outlook-Datendatei zu speichern.
+This file is too small to be an Outlook data file.	Diese Datei ist zu klein für eine Outlook-Datendatei.
+This isn't an Outlook data file (.pst or .ost).	Das ist keine Outlook-Datendatei (.pst oder .ost).
+This Outlook data file uses a format KUDUPST doesn't know (version {0}).	Diese Outlook-Datendatei nutzt ein Format, das KUDUPST nicht kennt (Version {0}).
+This Outlook data file uses an unknown kind of encryption.	Diese Outlook-Datendatei nutzt eine unbekannte Art der Verschlüsselung.
+This Outlook data file is damaged: its index is missing.	Diese Outlook-Datendatei ist beschädigt: Ihr Index fehlt.
+This Outlook data file is damaged: an index page is outside the file.	Diese Outlook-Datendatei ist beschädigt: Eine Indexseite liegt außerhalb der Datei.
+This Outlook data file is cut short.	Diese Outlook-Datendatei ist abgeschnitten.
+This Outlook data file is damaged: an index page is unreadable.	Diese Outlook-Datendatei ist beschädigt: Eine Indexseite ist unlesbar.
+This Outlook data file is damaged: its index is too deep.	Diese Outlook-Datendatei ist beschädigt: Ihr Index ist zu tief verschachtelt.
+This Outlook data file is damaged: item {0} is missing.	Diese Outlook-Datendatei ist beschädigt: Element {0} fehlt.
+This Outlook data file is damaged: block {0} is missing.	Diese Outlook-Datendatei ist beschädigt: Block {0} fehlt.
+This Outlook data file is damaged: a block is outside the file.	Diese Outlook-Datendatei ist beschädigt: Ein Block liegt außerhalb der Datei.
+This Outlook data file is damaged: a compressed block is unreadable.	Diese Outlook-Datendatei ist beschädigt: Ein komprimierter Block ist unlesbar.
+This Outlook data file is damaged: a block list is unreadable.	Diese Outlook-Datendatei ist beschädigt: Eine Blockliste ist unlesbar.
+This Outlook data file is damaged: a list of item parts is unreadable.	Diese Outlook-Datendatei ist beschädigt: Eine Liste von Elementteilen ist unlesbar.
+Too big for a heap: {0}	Too big for a heap: {0}
+Replace keeps the length.	Replace keeps the length.
+Found deleted items	Gefundene gelöschte Elemente
+Personal Folders	Personal Folders
+Top of Personal Folders	Top of Personal Folders
+Search Root	Search Root
+Deleted Items	Deleted Items
+The file is already finished.	The file is already finished.
+SMTP	SMTP
+Attachment	Anhang
+{0}.tmp	{0}.tmp
+Not an index file.	Keine Indexdatei.
+The search index is damaged.	Der Suchindex ist beschädigt.
+Index	Index
+KUDUPST index	KUDUPST index
+KUDUPST index (found items)	KUDUPST index (found items)
+Indexing for search… {0:P0}	Indexing for search… {0:P0}
+Indexing for search…	Suchindex wird erstellt…
+Error message shown: {0}	Error message shown: {0}
+All files	Alle Dateien
+Save	Speichern
+Cancel	Abbrechen
+Keep the folder structure (a folder for each Outlook folder)	Die Ordnerstruktur behalten (ein Ordner für jeden Outlook-Ordner)
+Put all emails in one PDF file (with a bookmark for each)	Alle E-Mails in eine PDF-Datei (mit einem Lesezeichen für jede)
+Also save pictures that are part of the email text (logos and the like)	Auch Bilder speichern, die zum E-Mail-Text gehören (Logos und Ähnliches)
+Export · KUDUPST	Exportieren · KUDUPST
+contacts	Kontakte
+calendar items	Kalendereinträge
+emails	E-Mails
+Export	Exportieren
+Save as	Speichern als
+Contacts (.vcf)	Kontakte (.vcf)
+All the contacts in one vCard file, for phones, Google Contacts, Apple Contacts, Thunderbird and Outlook.	Alle Kontakte in einer vCard-Datei, für Handys, Google Kontakte, Apple Kontakte, Thunderbird und Outlook.
+Contacts list (CSV)	Kontaktliste (CSV)
+A CSV file with the columns Outlook and Google Contacts use when importing contacts.	Eine CSV-Datei mit den Spalten, die Outlook und Google Kontakte beim Import von Kontakten nutzen.
+Calendar (.ics)	Kalender (.ics)
+All the calendar items in one file, for Google Calendar, Apple Calendar, Thunderbird and Outlook. Repeating items keep their pattern.	Alle Kalendereinträge in einer Datei, für Google Kalender, Apple Kalender, Thunderbird und Outlook. Wiederkehrende Einträge behalten ihr Muster.
+Email files (.eml)	E-Mail-Dateien (.eml)
+One file per email, with its attachments inside. Opens in Outlook, Thunderbird, Windows Mail and other mail programs.	Eine Datei pro E-Mail, mit ihren Anhängen darin. Öffnet sich in Outlook, Thunderbird, Windows Mail und anderen E-Mail-Programmen.
+Outlook file (.pst)	Outlook-Datei (.pst)
+One new Outlook data file with the folders and everything in them. The file you opened isn't changed.	Eine neue Outlook-Datendatei mit den Ordnern und allem darin. Die geöffnete Datei wird nicht verändert.
+Each email as a PDF, looking as it does on screen, with a list of its attachments.	Jede E-Mail als PDF, so wie sie auf dem Bildschirm aussieht, mit einer Liste ihrer Anhänge.
+Attachments only	Nur Anhänge
+The attached files, without the emails.	Die angehängten Dateien, ohne die E-Mails.
+List (CSV)	Liste (CSV)
+A list of the emails for Excel: date, from, to, subject, size and attachment names.	Eine Liste der E-Mails für Excel: Datum, Absender, Empfänger, Betreff, Größe und Namen der Anhänge.
+Which {0}	Welche {0}
+calendar item	Kalendereintrag
+contact	Kontakt
+email	E-Mail
+The selected {0}	Die ausgewählten {0}
+The {0} selected {1}	Die {0} ausgewählten {1}
+The search results ({0})	Die Suchergebnisse ({0})
+The folder "{0}" ({1})	Der Ordner „{0}“ ({1})
+"{0}" and the folders in it	„{0}“ und die Ordner darin
+Everything in "{0}"	Alles in „{0}“
+Everything in the file	Alles in der Datei
+All {0} single emails	Alle {0} einzelnen E-Mails
+This {0}	Diese(r/s) {0}
+Everything in all {0} open files	Alles in allen {0} geöffneten Dateien
+Choose…	Wählen…
+One .eml file per email, named by date and subject. Attachments stay inside each email.	Eine .eml-Datei pro E-Mail, benannt nach Datum und Betreff. Anhänge bleiben in jeder E-Mail.
+One new .pst file with the folders, emails with their attachments, contacts and calendar items. In Outlook: File, Open & Export, Open Outlook Data File.	Eine neue .pst-Datei mit den Ordnern, E-Mails mit ihren Anhängen, Kontakten und Kalendereinträgen. In Outlook: Datei, Öffnen und Exportieren, Outlook-Datendatei öffnen.
+Pictures from the internet are left out, as in the reading pane.	Bilder aus dem Internet werden weggelassen, wie im Lesebereich.
+Saving as PDF needs Microsoft Edge WebView2, which isn't installed (it's free from Microsoft).	Das Speichern als PDF braucht Microsoft Edge WebView2, das nicht installiert ist (es ist kostenlos von Microsoft).
+Files with the same name are numbered: "report (2).pdf". Attached emails are saved as .eml files.	Dateien mit gleichem Namen werden nummeriert: „report (2).pdf“. Angehängte E-Mails werden als .eml-Dateien gespeichert.
+One .vcf file with every contact, photos included. Contact groups are kept with their members.	Eine .vcf-Datei mit jedem Kontakt, Fotos eingeschlossen. Kontaktgruppen bleiben mit ihren Mitgliedern erhalten.
+One row per contact, ready to import into Outlook or Google Contacts. Group members are listed in the notes.	Eine Zeile pro Kontakt, bereit zum Import in Outlook oder Google Kontakte. Gruppenmitglieder stehen in den Notizen.
+One .ics file with every calendar item: repeats, skipped and moved times, reminders, attendees and time zones are kept.	Eine .ics-Datei mit jedem Kalendereintrag: Wiederholungen, ausgelassene und verschobene Termine, Erinnerungen, Teilnehmer und Zeitzonen bleiben erhalten.
+One row per email. Opens in Excel and other spreadsheet programs.	Eine Zeile pro E-Mail. Öffnet sich in Excel und anderen Tabellenprogrammen.
+Choose where to save	Wählen, wo gespeichert wird
+Emails	E-Mails
+Search results	Suchergebnisse
+All open files	Alle geöffneten Dateien
+Choose where to save.	Wählen Sie, wo gespeichert wird.
+Saving as PDF needs Microsoft Edge WebView2. It's free from Microsoft: {0}	Das Speichern als PDF braucht Microsoft Edge WebView2. Es ist kostenlos von Microsoft: {0}
+That folder can't be used: {0}	Dieser Ordner kann nicht verwendet werden: {0}
+The emails couldn't be listed: {0}	Die E-Mails konnten nicht aufgelistet werden: {0}
+There's nothing there to export.	Dort gibt es nichts zu exportieren.
+{0}.pst	{0}.pst
+.vcf	.vcf
+.ics	.ics
+.csv	.csv
+Stop	Stopp
+Exporting…	Wird exportiert…
+{0} items to {1}	{0} Elemente nach {1}
+{0} of {1}: {2}	{0} von {1}: {2}
+{0}.pdf	{0}.pdf
+{0}: the PDF couldn't be made.	{0}: Das PDF konnte nicht erstellt werden.
+The PDF files couldn't be joined: {0}: {1}	Die PDF-Dateien konnten nicht zusammengefügt werden: {0}: {1}
+Export stopped	Export gestoppt
+Export finished	Export fertig
+Export finished, with problems	Export fertig, mit Problemen
+{0} attachments saved from {1} emails.	{0} Anhänge aus {1} E-Mails gespeichert.
+{0} emails listed in {1}.	{0} E-Mails in {1} aufgelistet.
+{0} saved in {1}.	{0} in {1} gespeichert.
+{0} listed in {1}.	{0} in {1} aufgelistet.
+{0} read; no file was made.	{0} gelesen; es wurde keine Datei erstellt.
+{0} emails saved in one PDF.	{0} E-Mails in einem PDF gespeichert.
+{0} emails saved.	{0} E-Mails gespeichert.
+{0} couldn't be saved:	{0} konnten nicht gespeichert werden:
+Show in File Explorer	Im Datei-Explorer zeigen
+Close	Schließen
+This attached email couldn't be read.	Diese angehängte E-Mail konnte nicht gelesen werden.
+"{0}" can run programs on your computer. Only open it if you trust who sent it.\n\nOpen it anyway?	„{0}“ kann Programme auf Ihrem Computer ausführen. Öffnen Sie es nur, wenn Sie dem Absender vertrauen.\n\nTrotzdem öffnen?
+Couldn't open the attachment.\n\n{0}	Der Anhang konnte nicht geöffnet werden.\n\n{0}
+Save the attachment	Den Anhang speichern
+Couldn't save the attachment.\n\n{0}	Der Anhang konnte nicht gespeichert werden.\n\n{0}
+Choose a folder for the attachments	Einen Ordner für die Anhänge wählen
+Save as an email file	Als E-Mail-Datei speichern
+Email file	E-Mail-Datei
+Couldn't save the email.\n\n{0}	Die E-Mail konnte nicht gespeichert werden.\n\n{0}
+Saving as PDF needs Microsoft Edge WebView2, which isn't installed. It's free from Microsoft.	Das Speichern als PDF braucht Microsoft Edge WebView2, das nicht installiert ist. Es ist kostenlos von Microsoft.
+Save as PDF	Als PDF speichern
+PDF file	PDF-Datei
+Couldn't save the PDF.	Das PDF konnte nicht gespeichert werden.
+Subject: {0}	Betreff: {0}
+From: {0}	Von: {0}
+Sent by: {0}	Gesendet von: {0}
+Sent: {0}	Gesendet: {0}
+Received: {0}	Empfangen: {0}
+Message ID: {0}	Nachrichten-ID: {0}
+Type: {0}	Typ: {0}
+Size: {0}	Größe: {0}
+This item has no internet headers (it may have been written in Outlook, or come from Exchange).	Dieses Element hat keine Internet-Kopfzeilen (vielleicht wurde es in Outlook geschrieben oder kommt von Exchange).
+Details	Details
+Where the email came from and how it travelled, as its mail servers recorded it.	Woher die E-Mail kam und welchen Weg sie nahm, wie ihre Mailserver es aufgezeichnet haben.
+Copy	Kopieren
+Details · KUDUPST	Details · KUDUPST
+Open	Öffnen
+Save as…	Speichern als…
+No attachments	Keine Anhänge
+Save all attachments…	Alle Anhänge speichern…
+Open this email in its own window	Diese E-Mail in einem eigenen Fenster öffnen
+Save this email as an email file (.eml) or a PDF	Diese E-Mail als E-Mail-Datei (.eml) oder PDF speichern
+Email file (.eml)…	E-Mail-Datei (.eml)…
+PDF…	PDF…
+Open or save this email's attachments	Die Anhänge dieser E-Mail öffnen oder speichern
+Print	Drucken
+Print this email	Diese E-Mail drucken
+The internet headers and other details of this email	Die Internet-Kopfzeilen und andere Details dieser E-Mail
+{0} - KUDUPST	{0} - KUDUPST
+OK	OK
+Not Found	Not Found
+Blocked	Blockiert
+Open this link in your web browser?\n\n{0}	Diesen Link in Ihrem Webbrowser öffnen?\n\n{0}
+Show pictures	Bilder zeigen
+Choose an email to read it here.	Wählen Sie eine E-Mail, um sie hier zu lesen.
+Install Microsoft Edge WebView2 (free, from Microsoft) to see emails as they were designed. Showing the text only.	Installieren Sie Microsoft Edge WebView2 (kostenlos, von Microsoft), um E-Mails so zu sehen, wie sie gestaltet wurden. Es wird nur der Text gezeigt.
+Pictures from the internet are blocked, so the sender can't tell you've opened this email.	Bilder aus dem Internet werden blockiert, damit der Absender nicht erfährt, dass Sie diese E-Mail geöffnet haben.
+From:	Von:
+Date:	Datum:
+To:	An:
+Cc:	Cc:
+Attachment:	Anhang:
+document.body ? document.body.innerText : ''	document.body ? document.body.innerText : ''
+KUDUPST PDF	KUDUPST PDF
+Search emails	E-Mails durchsuchen
+With attachments	Mit Anhängen
+Show system folders	Systemordner zeigen
+Look deeper for deleted items	Gründlicher nach gelöschten Elementen suchen
+Open…	Öffnen…
+Open a .pst, .ost, .msg or .eml file, as well as the ones open now (Ctrl+O)	Eine .pst-, .ost-, .msg- oder .eml-Datei öffnen, zusätzlich zu den gerade geöffneten (Strg+O)
+Save emails as email files, PDF, attachments only, or a list for Excel	E-Mails als E-Mail-Dateien, PDF, nur Anhänge oder als Liste für Excel speichern
+Settings	Einstellungen
+About	Info
+Folders	Ordner
+Reads the whole file for what's left of deleted items. Takes longer on big files; some may be only partly there.	Liest die ganze Datei nach Resten gelöschter Elemente. Dauert bei großen Dateien länger; manche sind vielleicht nur teilweise da.
+Close this file	Diese Datei schließen
+Close the file shown (the others stay open)	Die angezeigte Datei schließen (die anderen bleiben offen)
+Close all	Alle schließen
+Close every open file	Jede geöffnete Datei schließen
+Words to look for in the emails: subject, sender, recipients, text and attachment names	Wörter, nach denen in den E-Mails gesucht wird: Betreff, Absender, Empfänger, Text und Namen der Anhänge
+Search	Suchen
+This file	Diese Datei
+This folder	Dieser Ordner
+Where to look	Wo gesucht wird
+Everything	Alles
+What to look in	Worin gesucht wird
+Dates and attachments	Datum und Anhänge
+Filters	Filter
+to	bis
+Clear	Leeren
+Sort the list	Die Liste sortieren
+{0} {1} is available	{0} {1} ist verfügbar
+Open an Outlook data file	Eine Outlook-Datendatei öffnen
+PST and OST files, and single emails saved as .msg or .eml. Outlook isn't needed, and the file is only read, never changed.	PST- und OST-Dateien sowie einzelne E-Mails, die als .msg oder .eml gespeichert sind. Outlook wird nicht gebraucht, und die Datei wird nur gelesen, nie verändert.
+Open a file…	Eine Datei öffnen…
+or drop it on this window	oder legen Sie sie auf diesem Fenster ab
+Opened recently	Zuletzt geöffnet
+Nothing opened yet	Noch nichts geöffnet
+Clear this list	Diese Liste leeren
+Open an Outlook data file or an email	Eine Outlook-Datendatei oder eine E-Mail öffnen
+Outlook files and emails	Outlook-Dateien und E-Mails
+Outlook data files (*.pst, *.ost)	Outlook-Datendateien (*.pst, *.ost)
+Emails (*.msg, *.eml)	E-Mails (*.msg, *.eml)
+That's a folder. Choose a .pst, .ost, .msg or .eml file.	Das ist ein Ordner. Wählen Sie eine .pst-, .ost-, .msg- oder .eml-Datei.
+Couldn't open "{0}".\n\n{1}	„{0}“ konnte nicht geöffnet werden.\n\n{1}
+{0} files	{0} Dateien
+{0} files open	{0} Dateien geöffnet
+Close "{0}"	„{0}“ schließen
+Close the single emails	Die einzelnen E-Mails schließen
+Close all files	Alle Dateien schließen
+Search is limited: the search index of {0} couldn't be made ({1})	Die Suche ist eingeschränkt: Der Suchindex von {0} konnte nicht erstellt werden ({1})
+Couldn't finish the search index: {0}	Der Suchindex konnte nicht fertiggestellt werden: {0}
+Search ready · {0} items · still making the index of {1}	Suche bereit · {0} Elemente · der Index von {1} wird noch erstellt
+Search ready · {0} items here, {1} in all open files	Suche bereit · {0} Elemente hier, {1} in allen geöffneten Dateien
+Search ready · {0} items	Suche bereit · {0} Elemente
+Making the search index of {0}	Der Suchindex von {0} wird erstellt
+Looking through the whole file…	Die ganze Datei wird durchsucht…
+Looking through the whole file… {0}	Die ganze Datei wird durchsucht… {0}
+Stopped looking.	Suche gestoppt.
+Couldn't look through the whole file: {0}	Die ganze Datei konnte nicht durchsucht werden: {0}
+Stop looking	Suche stoppen
+Looked through the whole file: no deleted items left in it.	Die ganze Datei wurde durchsucht: Es sind keine gelöschten Elemente mehr darin.
+Looked through the whole file: {0} found ({1} only partly).	Die ganze Datei wurde durchsucht: {0} gefunden ({1} nur teilweise).
+Looked through the whole file: {0} found.	Die ganze Datei wurde durchsucht: {0} gefunden.
+deleted item	gelöschtes Element
+Some folders of {0} couldn't be read: {1}	Einige Ordner von {0} konnten nicht gelesen werden: {1}
+Single emails	Einzelne E-Mails
+1 email file	1 E-Mail-Datei
+{0} email files	{0} E-Mail-Dateien
+Reading the folder…	Der Ordner wird gelesen…
+This folder couldn't be read: {0}	Dieser Ordner konnte nicht gelesen werden: {0}
+A search folder: Outlook keeps its results elsewhere, so it has nothing to show here.	Ein Suchordner: Outlook bewahrt seine Ergebnisse woanders auf, daher gibt es hier nichts zu zeigen.
+{0} in {1} ({2})	{0} in {1} ({2})
+{0} in {1}	{0} in {1}
+Searching…	Wird gesucht…
+Single emails › {0}	Einzelne E-Mails › {0}
+The search didn't work: {0}	Die Suche hat nicht funktioniert: {0}
+all {0} open files	alle {0} geöffneten Dateien
+the single emails	die einzelnen E-Mails
+Nothing found	Nichts gefunden
+1 item found	1 Element gefunden
+{0} items found	{0} Elemente gefunden
+so far (the search index is still being made)	bisher (der Suchindex wird noch erstellt)
+Newest first	Neueste zuerst
+Oldest first	Älteste zuerst
+Largest first	Größte zuerst
+Name	Name
+Contacts	Kontakte
+Calendar	Kalender
+{0} selected	{0} ausgewählt
+This item couldn't be read: {0}	Dieses Element konnte nicht gelesen werden: {0}
+This item couldn't be read.\n\n{0}	Dieses Element konnte nicht gelesen werden.\n\n{0}
+Open in its own window	In einem eigenen Fenster öffnen
+Export the {0} selected…	Die {0} ausgewählten exportieren…
+Export…	Exportieren…
+Settings · KUDUPST	Einstellungen · KUDUPST
+Appearance	Aussehen
+Same as Windows	Wie Windows
+Language	Sprache
+Privacy	Datenschutz
+Always show pictures from the internet in emails	Bilder aus dem Internet in E-Mails immer zeigen
+Off: they're blocked until you click "Show pictures", so senders can't tell you opened their email.	Aus: Sie sind blockiert, bis Sie auf „Bilder zeigen“ klicken, damit Absender nicht erfahren, dass Sie ihre E-Mail geöffnet haben.
+File Explorer	Datei-Explorer
+Add "Open with KUDUPST" to the right-click menu of .pst, .ost, .msg and .eml files	„Mit KUDUPST öffnen“ zum Rechtsklickmenü von .pst-, .ost-, .msg- und .eml-Dateien hinzufügen
+Open these files in KUDUPST when they're double-clicked	Diese Dateien beim Doppelklick in KUDUPST öffnen
+For your Windows account only. If you chose another program in Windows' "Open with", Windows keeps that choice. On Windows 11 the menu is under "Show more options".	Nur für Ihr Windows-Konto. Haben Sie in „Öffnen mit“ von Windows ein anderes Programm gewählt, behält Windows diese Wahl. Unter Windows 11 steht das Menü unter „Weitere Optionen anzeigen“.
+Search indexes use {0} in your AppData folder. They're never stored next to your files.	Die Suchindizes belegen {0} in Ihrem AppData-Ordner. Sie werden nie neben Ihren Dateien gespeichert.
+Delete all search indexes	Alle Suchindizes löschen
+Delete the search indexes? They're made again when you next open a file.	Die Suchindizes löschen? Sie werden beim nächsten Öffnen einer Datei neu erstellt.
+Some indexes are in use and weren't deleted.\n\n{0}	Einige Indizes sind in Gebrauch und wurden nicht gelöscht.\n\n{0}
+Updates	Updates
+Check for a new KUDUPST version when it starts	Beim Start nach einer neuen KUDUPST-Version suchen
+Only asks GitHub for the latest version number. Nothing is downloaded without asking.	Fragt GitHub nur nach der neuesten Versionsnummer. Ohne Nachfrage wird nichts heruntergeladen.
+About KUDUPST	Über KUDUPST
+Password	Passwort
+That's not the password.	Das ist nicht das Passwort.
+Forgot the password?	Passwort vergessen?
+Outlook's password only stops Outlook from opening the file; the emails in it aren't locked with it, so KUDUPST can read them anyway.\n\nOnly do this with your own files, or files you're allowed to read.\n\nOpen it without the password?	Das Outlook-Passwort hält nur Outlook davon ab, die Datei zu öffnen; die E-Mails darin sind damit nicht verschlossen, daher kann KUDUPST sie trotzdem lesen.\n\nTun Sie das nur mit Ihren eigenen Dateien oder Dateien, die Sie lesen dürfen.\n\nOhne Passwort öffnen?
+This file has a password	Diese Datei hat ein Passwort
+"{0}" was given a password in Outlook. Type it to open the file.	„{0}“ hat in Outlook ein Passwort bekommen. Geben Sie es ein, um die Datei zu öffnen.
+Password · KUDUPST	Passwort · KUDUPST
+KUDUPST	KUDUPST
+Version {0} · Read, search and export Outlook files	Version {0} · Outlook-Dateien lesen, durchsuchen und exportieren
+Azeem, with Claude and	Azeem, with Claude and
+Made by	Made by
+Licence	Lizenz
+MIT · free and open source	MIT · frei und quelloffen
+View	Ansehen
+Source code	Quellcode
+Reading files	Dateien lesen
+Its own reader for Outlook PST and OST files, .msg and .eml emails	Ein eigener Leser für Outlook-PST- und -OST-Dateien sowie .msg- und .eml-E-Mails
+Showing emails	E-Mails anzeigen
+Microsoft Edge WebView2 {0}	Microsoft Edge WebView2 {0}
+Text only (Microsoft Edge WebView2 isn't installed)	Nur Text (Microsoft Edge WebView2 ist nicht installiert)
+Third-party	Drittanbieter
+Third-party notices	Hinweise zu Drittanbietern
+KUDUPST only reads your files; it never changes them. Search indexes are kept in your AppData folder. Nothing is sent anywhere.	KUDUPST liest Ihre Dateien nur; es verändert sie nie. Suchindizes liegen in Ihrem AppData-Ordner. Es wird nichts irgendwohin gesendet.
+Check for updates	Nach Updates suchen
+Couldn't find any published version yet.	Es wurde noch keine veröffentlichte Version gefunden.
+KUDUPST {0} is available. Open the download page?	KUDUPST {0} ist verfügbar. Die Download-Seite öffnen?
+You have the latest version.	Sie haben die neueste Version.
+Couldn't check for updates. Check your internet connection and try again.	Konnte nicht nach Updates suchen. Prüfen Sie Ihre Internetverbindung und versuchen Sie es noch einmal.
+Count	Anzahl
+(no name)	(kein Name)
+.msg and .eml files open on their own	.msg- und .eml-Dateien öffnen sich einzeln
+{0} items, {1} not read	{0} Elemente, {1} ungelesen
+All day, {0} days	Ganztägig, {0} Tage
+All day	Ganztägig
+Partial	Teilweise
+(no sender)	(kein Absender)
+(repeats)	(wiederholt sich)
+In: {0}	In: {0}
+Deleted, and only partly found	Gelöscht und nur teilweise gefunden
+Deleted (found inside the file)	Gelöscht (in der Datei gefunden)
+Was in {0}	War in {0}
+{0} ran into a problem it couldn't get past, and has to close.	{0} ist auf ein Problem gestoßen, das es nicht lösen konnte, und muss sich schließen.
+{0} contact	{0} Kontakt
+{0} contacts	{0} Kontakte
+{0} calendar item	{0} Kalendereintrag
+{0} calendar items	{0} Kalendereinträge
+{0} item	{0} Element
+{0} items	{0} Elemente
+{0} deleted item	{0} gelöschtes Element
+{0} deleted items	{0} gelöschte Elemente

@@ -1,0 +1,583 @@
+Something went wrong:\n\n{0}	ஏதோ தவறு நடந்துவிட்டது:\n\n{0}
+Azeem Bukhari	Azeem Bukhari
+less than a second	ஒரு வினாடிக்கும் குறைவு
+{0} h {1} min	{0} ம {1} நிமி
+{0} min {1} s	{0} நிமி {1} வி
+This email file is too big to open (over 300 MB).	இந்த மின்னஞ்சல் கோப்பு திறக்க மிகப் பெரியது (300 MB-க்கு மேல்).
+"{0}" was open last time but isn't there now, so it was left out.	"{0}" கடந்த முறை திறந்திருந்தது, ஆனால் இப்போது இல்லை, எனவே விடப்பட்டது.
+{0} files open last time aren't there now, so they were left out: {1}	கடந்த முறை திறந்திருந்த {0} கோப்புகள் இப்போது இல்லை, எனவே விடப்பட்டன: {1}
+Theme	தோற்றம்
+Recent	சமீபத்தியவை
+Outlook data file	Outlook தரவுக் கோப்பு
+Outlook offline data file	Outlook ஆஃப்லைன் தரவுக் கோப்பு
+Outlook email	Outlook மின்னஞ்சல்
+Email message	மின்னஞ்சல் செய்தி
+Open with KUDUPST	KUDUPST மூலம் திற
+Missing theme resource {0}	Missing theme resource {0}
+Light	வெளிர்
+Styles	Styles
+Dark	இருண்ட
+Application	Application
+,PREF	,PREF
+WORK	WORK
+HOME	HOME
+POSTAL	POSTAL
+Contact group members:\n{0}	Contact group members:\n{0}
+Title	Title
+First Name	First Name
+Middle Name	Middle Name
+Last Name	Last Name
+Suffix	Suffix
+Nickname	புனைபெயர்
+Company	நிறுவனம்
+Department	துறை
+Job Title	Job Title
+Office Location	Office Location
+Manager's Name	Manager's Name
+Assistant's Name	Assistant's Name
+Business Street	Business Street
+Business City	Business City
+Business State	Business State
+Business Postal Code	Business Postal Code
+Business Country/Region	Business Country/Region
+Home Street	Home Street
+Home City	Home City
+Home State	Home State
+Home Postal Code	Home Postal Code
+Home Country/Region	Home Country/Region
+Other Street	Other Street
+Other City	Other City
+Other State	Other State
+Other Postal Code	Other Postal Code
+Other Country/Region	Other Country/Region
+Assistant's Phone	Assistant's Phone
+Business Fax	Business Fax
+Business Phone	Business Phone
+Business Phone 2	Business Phone 2
+Car Phone	Car Phone
+Company Main Phone	Company Main Phone
+Home Fax	Home Fax
+Home Phone	Home Phone
+Home Phone 2	Home Phone 2
+Mobile Phone	Mobile Phone
+Other Phone	Other Phone
+Pager	Pager
+Primary Phone	Primary Phone
+E-mail Address	E-mail Address
+E-mail Display Name	E-mail Display Name
+E-mail 2 Address	E-mail 2 Address
+E-mail 2 Display Name	E-mail 2 Display Name
+E-mail 3 Address	E-mail 3 Address
+E-mail 3 Display Name	E-mail 3 Display Name
+Anniversary	ஆண்டு நிறைவு
+Birthday	பிறந்தநாள்
+Spouse	Spouse
+Web Page	Web Page
+Personal Web Page	Personal Web Page
+Categories	வகைகள்
+Notes	குறிப்புகள்
+Contact group members: {0}	Contact group members: {0}
+Work	அலுவலகம்
+Business	வணிகம்
+Home	வீடு
+Other	பிற
+{0} Street	{0} Street
+{0} City	{0} City
+{0} State	{0} State
+{0} Postal Code	{0} Postal Code
+E-mail{0} Address	E-mail{0} Address
+E-mail{0} Display Name	E-mail{0} Display Name
+EXDATE{0}	EXDATE{0}
+TRANSPARENT	TRANSPARENT
+OPAQUE	OPAQUE
+FREE	FREE
+TENTATIVE	TENTATIVE
+OOF	OOF
+WORKINGELSEWHERE	WORKINGELSEWHERE
+BUSY	BUSY
+PRIVATE	PRIVATE
+CONFIDENTIAL	CONFIDENTIAL
+PUBLIC	PUBLIC
+OPT-PARTICIPANT	OPT-PARTICIPANT
+NON-PARTICIPANT	NON-PARTICIPANT
+REQ-PARTICIPANT	REQ-PARTICIPANT
+ACCEPTED	ACCEPTED
+DECLINED	DECLINED
+NEEDS-ACTION	NEEDS-ACTION
+Reminder	நினைவூட்டல்
+mailto:{0}	mailto:{0}
+Time zone	நேர மண்டலம்
+PDF is saved by the app window.	PDF is saved by the app window.
+{0}.eml	{0}.eml
+Folder	கோப்புறை
+Date	தேதி
+From	இதிலிருந்து
+From address	அனுப்புநர் முகவரி
+To	இங்கே
+Cc	Cc
+Subject	பொருள்
+Size (KB)	அளவு (KB)
+Attachments	இணைப்புகள்
+Read	படித்தது
+Type	வகை
+Yes	ஆம்
+No	இல்லை
+Exported items	Exported items
+{0}.unfinished	{0}.unfinished
+(no subject)	(பொருள் இல்லை)
+Free	ஓய்வு
+Tentative	உறுதியில்லை
+Away	வெளியே
+Working elsewhere	வேறு இடத்தில் பணி
+Busy	பணியில்
+Organiser	ஏற்பாட்டாளர்
+Accepted	ஏற்கப்பட்டது
+Declined	மறுக்கப்பட்டது
+No reply	பதில் இல்லை
+Optional	விருப்பத்தேர்வு
+Room or equipment	அறை அல்லது உபகரணம்
+Required	தேவை
+Sunday	ஞாயிறு
+Monday	திங்கள்
+Tuesday	செவ்வாய்
+Wednesday	புதன்
+Thursday	வியாழன்
+Friday	வெள்ளி
+Saturday	சனி
+{0} and {1}	{0} மற்றும் {1}
+Every {0}	Every {0}
+Every {0} {1}	Every {0} {1}
+first	first
+Every weekday	Every weekday
+Every {0} weeks on {1}	Every {0} weeks on {1}
+{1} on day {0}	{1} on day {0}
+{3} on the {0} {1} of {2}	{3} on the {0} {1} of {2}
+{2} on the {0} {1}	{2} on the {0} {1}
+{1} on the last day of {0}	{1} on the last day of {0}
+{0} on the last day	{0} on the last day
+Repeats	மீண்டும் நிகழும்
+, once	, once
+, {0} times	, {0} times
+, until {0}	, until {0}
+The repeat details are damaged.	மீண்டும் நிகழும் விவரங்கள் சேதமடைந்துள்ளன.
+Mobile	கைபேசி
+Business 2	வணிகம் 2
+Home 2	வீடு 2
+Business fax	வணிகத் தொலைநகல்
+Home fax	வீட்டுத் தொலைநகல்
+Car	கார்
+Primary	முதன்மை
+Company main	நிறுவன முதன்மை எண்
+Assistant	உதவியாளர்
+Keywords	முக்கியச் சொற்கள்
+Bcc	Bcc
+Sender	Sender
+ddd, dd MMM yyyy HH:mm:ss '+0000'	ddd, dd MMM yyyy HH:mm:ss '+0000'
+References	References
+Importance	முக்கியத்துவம்
+high	high
+low	low
+This is a message in MIME format.	This is a message in MIME format.
+Content-Transfer-Encoding: quoted-printable	Content-Transfer-Encoding: quoted-printable
+Content-Type: message/rfc822	Content-Type: message/rfc822
+Content-Disposition: attachment	Content-Disposition: attachment
+Content-Transfer-Encoding: base64	Content-Transfer-Encoding: base64
+inline	inline
+attachment	attachment
+Content-ID: <	Content-ID: <
+(\\r?\\n[ \\t]*){3,}	(\\r?\\n[ \\t]*){3,}
+default-src 'none'; img-src * data: blob:; style-src * 'unsafe-inline'; font-src * data:; media-src *	default-src 'none'; img-src * data: blob:; style-src * 'unsafe-inline'; font-src * data:; media-src *
+default-src 'none'; img-src data: blob: {0}; style-src 'unsafe-inline' {1}; font-src data:	default-src 'none'; img-src data: blob: {0}; style-src 'unsafe-inline' {1}; font-src data:
+Deleted	நீக்கப்பட்டது
+Found inside the file (it was in {0}).	கோப்புக்குள் கண்டுபிடிக்கப்பட்டது ({0}-இல் இருந்தது).
+Found inside the file.	கோப்புக்குள் கண்டுபிடிக்கப்பட்டது.
+Only part of it is left: some text, recipients or attachments may be missing.	அதில் ஒரு பகுதி மட்டுமே மீதம்: சில உரை, பெறுநர்கள் அல்லது இணைப்புகள் இல்லாமல் இருக்கலாம்.
+1 member	1 உறுப்பினர்
+{0} members	{0} உறுப்பினர்கள்
+Sent by	அனுப்பியவர்
+Sent	அனுப்பியது
+High	அதிகம்
+Sensitivity	உணர்திறன்
+Private	தனிப்பட்டது
+Confidential	ரகசியம்
+" title="Open">	" title="Open">
+Full name	முழுப் பெயர்
+File as	இப்படிச் சேமி
+Job title	பணிப் பெயர்
+Office	அலுவலகம்
+Profession	தொழில்
+Email	மின்னஞ்சல்
+{0} phone	{0} தொலைபேசி
+{0} address	{0} முகவரி
+Web page	வலைப்பக்கம்
+Chat address	அரட்டை முகவரி
+Partner	துணைவர்
+Manager	மேலாளர்
+When	எப்போது
+Where	எங்கே
+Attendees	பங்கேற்பாளர்கள்
+None	எதுவுமில்லை
+Show as	இப்படிக் காட்டு
+{0}, all day	{0}, நாள் முழுவதும்
+When it starts	தொடங்கும்போது
+1 week before	1 வாரம் முன்
+{0} weeks before	{0} வாரங்கள் முன்
+1 day before	1 நாள் முன்
+{0} days before	{0} நாட்கள் முன்
+1 hour before	1 மணி நேரம் முன்
+{0} hours before	{0} மணி நேரம் முன்
+1 minute before	1 நிமிடம் முன்
+{0} minutes before	{0} நிமிடங்கள் முன்
+{0} bytes	{0} பைட்டுகள்
+Meeting request	கூட்ட அழைப்பு
+Appointment	சந்திப்பு
+Contact	தொடர்பு
+Contact group	தொடர்புக் குழு
+Task	பணி
+Note	குறிப்பு
+Journal entry	நாட்குறிப்புப் பதிவு
+Delivery report	விநியோக அறிக்கை
+Item	உருப்படி
+Received	பெறப்பட்டது
+Attached email	இணைக்கப்பட்ட மின்னஞ்சல்
+This isn't an Outlook .msg file.	இது Outlook .msg கோப்பு அல்ல.
+This .msg file is damaged.	இந்த .msg கோப்பு சேதமடைந்துள்ளது.
+This Outlook data file is damaged: an item's contents are unreadable.	இந்த Outlook தரவுக் கோப்பு சேதமடைந்துள்ளது: ஒரு உருப்படியின் உள்ளடக்கத்தைப் படிக்க முடியவில்லை.
+This Outlook data file is damaged: an index inside an item is unreadable.	இந்த Outlook தரவுக் கோப்பு சேதமடைந்துள்ளது: ஒரு உருப்படிக்குள் உள்ள அட்டவணையைப் படிக்க முடியவில்லை.
+This Outlook data file is damaged: an item's properties are unreadable.	இந்த Outlook தரவுக் கோப்பு சேதமடைந்துள்ளது: ஒரு உருப்படியின் பண்புகளைப் படிக்க முடியவில்லை.
+This Outlook data file is damaged: a list of items is unreadable.	இந்த Outlook தரவுக் கோப்பு சேதமடைந்துள்ளது: உருப்படிகளின் பட்டியலைப் படிக்க முடியவில்லை.
+A block holds 1 to 8176 bytes.	A block holds 1 to 8176 bytes.
+This item is too big to save in an Outlook data file.	இந்த உருப்படி Outlook தரவுக் கோப்பில் சேமிக்க மிகப் பெரியது.
+This item has too many parts to save in an Outlook data file.	Outlook தரவுக் கோப்பில் சேமிக்க இந்த உருப்படியில் மிக அதிகப் பகுதிகள் உள்ளன.
+This file is too small to be an Outlook data file.	Outlook தரவுக் கோப்பாக இருக்க இந்தக் கோப்பு மிகச் சிறியது.
+This isn't an Outlook data file (.pst or .ost).	இது Outlook தரவுக் கோப்பு (.pst அல்லது .ost) அல்ல.
+This Outlook data file uses a format KUDUPST doesn't know (version {0}).	இந்த Outlook தரவுக் கோப்பு KUDUPST-க்குத் தெரியாத வடிவத்தைப் பயன்படுத்துகிறது (பதிப்பு {0}).
+This Outlook data file uses an unknown kind of encryption.	இந்த Outlook தரவுக் கோப்பு தெரியாத வகை மறையாக்கத்தைப் பயன்படுத்துகிறது.
+This Outlook data file is damaged: its index is missing.	இந்த Outlook தரவுக் கோப்பு சேதமடைந்துள்ளது: அதன் அட்டவணை காணவில்லை.
+This Outlook data file is damaged: an index page is outside the file.	இந்த Outlook தரவுக் கோப்பு சேதமடைந்துள்ளது: ஒரு அட்டவணைப் பக்கம் கோப்புக்கு வெளியே உள்ளது.
+This Outlook data file is cut short.	இந்த Outlook தரவுக் கோப்பு இடையில் துண்டிக்கப்பட்டுள்ளது.
+This Outlook data file is damaged: an index page is unreadable.	இந்த Outlook தரவுக் கோப்பு சேதமடைந்துள்ளது: ஒரு அட்டவணைப் பக்கத்தைப் படிக்க முடியவில்லை.
+This Outlook data file is damaged: its index is too deep.	இந்த Outlook தரவுக் கோப்பு சேதமடைந்துள்ளது: அதன் அட்டவணை மிக ஆழமானது.
+This Outlook data file is damaged: item {0} is missing.	இந்த Outlook தரவுக் கோப்பு சேதமடைந்துள்ளது: உருப்படி {0} காணவில்லை.
+This Outlook data file is damaged: block {0} is missing.	இந்த Outlook தரவுக் கோப்பு சேதமடைந்துள்ளது: தொகுதி {0} காணவில்லை.
+This Outlook data file is damaged: a block is outside the file.	இந்த Outlook தரவுக் கோப்பு சேதமடைந்துள்ளது: ஒரு தொகுதி கோப்புக்கு வெளியே உள்ளது.
+This Outlook data file is damaged: a compressed block is unreadable.	இந்த Outlook தரவுக் கோப்பு சேதமடைந்துள்ளது: சுருக்கப்பட்ட ஒரு தொகுதியைப் படிக்க முடியவில்லை.
+This Outlook data file is damaged: a block list is unreadable.	இந்த Outlook தரவுக் கோப்பு சேதமடைந்துள்ளது: ஒரு தொகுதிப் பட்டியலைப் படிக்க முடியவில்லை.
+This Outlook data file is damaged: a list of item parts is unreadable.	இந்த Outlook தரவுக் கோப்பு சேதமடைந்துள்ளது: உருப்படிப் பகுதிகளின் பட்டியலைப் படிக்க முடியவில்லை.
+Too big for a heap: {0}	Too big for a heap: {0}
+Replace keeps the length.	Replace keeps the length.
+Found deleted items	கண்டுபிடித்த நீக்கப்பட்ட உருப்படிகள்
+Personal Folders	Personal Folders
+Top of Personal Folders	Top of Personal Folders
+Search Root	Search Root
+Deleted Items	Deleted Items
+The file is already finished.	The file is already finished.
+SMTP	SMTP
+Attachment	இணைப்பு
+{0}.tmp	{0}.tmp
+Not an index file.	அட்டவணைக் கோப்பு அல்ல.
+The search index is damaged.	தேடல் அட்டவணை சேதமடைந்துள்ளது.
+Index	Index
+KUDUPST index	KUDUPST index
+KUDUPST index (found items)	KUDUPST index (found items)
+Indexing for search… {0:P0}	Indexing for search… {0:P0}
+Indexing for search…	தேடலுக்காக அட்டவணைப்படுத்துகிறது…
+Error message shown: {0}	Error message shown: {0}
+All files	அனைத்துக் கோப்புகளும்
+Save	சேமி
+Cancel	ரத்துசெய்
+Keep the folder structure (a folder for each Outlook folder)	கோப்புறை அமைப்பை வைத்திரு (ஒவ்வொரு Outlook கோப்புறைக்கும் ஒரு கோப்புறை)
+Put all emails in one PDF file (with a bookmark for each)	அனைத்து மின்னஞ்சல்களையும் ஒரே PDF கோப்பில் வை (ஒவ்வொன்றுக்கும் ஒரு புக்மார்க்குடன்)
+Also save pictures that are part of the email text (logos and the like)	மின்னஞ்சல் உரையின் பகுதியான படங்களையும் சேமி (லோகோக்கள் போன்றவை)
+Export · KUDUPST	ஏற்றுமதி · KUDUPST
+contacts	தொடர்புகள்
+calendar items	நாள்காட்டி உருப்படிகள்
+emails	மின்னஞ்சல்கள்
+Export	ஏற்றுமதி செய்
+Save as	இப்படிச் சேமி
+Contacts (.vcf)	தொடர்புகள் (.vcf)
+All the contacts in one vCard file, for phones, Google Contacts, Apple Contacts, Thunderbird and Outlook.	அனைத்துத் தொடர்புகளும் ஒரே vCard கோப்பில், போன்கள், Google Contacts, Apple Contacts, Thunderbird, Outlook ஆகியவற்றுக்கு.
+Contacts list (CSV)	தொடர்புப் பட்டியல் (CSV)
+A CSV file with the columns Outlook and Google Contacts use when importing contacts.	தொடர்புகளை இறக்கும்போது Outlook, Google Contacts பயன்படுத்தும் நெடுவரிசைகளுடன் ஒரு CSV கோப்பு.
+Calendar (.ics)	நாள்காட்டி (.ics)
+All the calendar items in one file, for Google Calendar, Apple Calendar, Thunderbird and Outlook. Repeating items keep their pattern.	அனைத்து நாள்காட்டி உருப்படிகளும் ஒரே கோப்பில், Google Calendar, Apple Calendar, Thunderbird, Outlook ஆகியவற்றுக்கு. மீண்டும் நிகழும் உருப்படிகள் அவற்றின் முறையை வைத்திருக்கும்.
+Email files (.eml)	மின்னஞ்சல் கோப்புகள் (.eml)
+One file per email, with its attachments inside. Opens in Outlook, Thunderbird, Windows Mail and other mail programs.	ஒவ்வொரு மின்னஞ்சலுக்கும் ஒரு கோப்பு, அதன் இணைப்புகள் உள்ளே. Outlook, Thunderbird, Windows Mail மற்றும் பிற மின்னஞ்சல் நிரல்களில் திறக்கும்.
+Outlook file (.pst)	Outlook கோப்பு (.pst)
+One new Outlook data file with the folders and everything in them. The file you opened isn't changed.	கோப்புறைகளுடனும் அவற்றிலுள்ள அனைத்துடனும் ஒரு புதிய Outlook தரவுக் கோப்பு. நீங்கள் திறந்த கோப்பு மாற்றப்படாது.
+Each email as a PDF, looking as it does on screen, with a list of its attachments.	ஒவ்வொரு மின்னஞ்சலும் திரையில் தோன்றுவது போலவே PDF ஆக, அதன் இணைப்புகளின் பட்டியலுடன்.
+Attachments only	இணைப்புகள் மட்டும்
+The attached files, without the emails.	மின்னஞ்சல்கள் இல்லாமல் இணைக்கப்பட்ட கோப்புகள்.
+List (CSV)	பட்டியல் (CSV)
+A list of the emails for Excel: date, from, to, subject, size and attachment names.	Excel-க்கான மின்னஞ்சல்களின் பட்டியல்: தேதி, அனுப்புநர், பெறுநர், பொருள், அளவு, இணைப்புப் பெயர்கள்.
+Which {0}	எந்த {0}
+calendar item	நாள்காட்டி உருப்படி
+contact	தொடர்பு
+email	மின்னஞ்சல்
+The selected {0}	தேர்ந்தெடுத்த {0}
+The {0} selected {1}	தேர்ந்தெடுத்த {0} {1}
+The search results ({0})	தேடல் முடிவுகள் ({0})
+The folder "{0}" ({1})	"{0}" கோப்புறை ({1})
+"{0}" and the folders in it	"{0}"-உம் அதிலுள்ள கோப்புறைகளும்
+Everything in "{0}"	"{0}"-இல் உள்ள அனைத்தும்
+Everything in the file	கோப்பிலுள்ள அனைத்தும்
+All {0} single emails	அனைத்து {0} தனி மின்னஞ்சல்களும்
+This {0}	இந்த {0}
+Everything in all {0} open files	திறந்த {0} கோப்புகளிலும் உள்ள அனைத்தும்
+Choose…	தேர்ந்தெடு…
+One .eml file per email, named by date and subject. Attachments stay inside each email.	ஒவ்வொரு மின்னஞ்சலுக்கும் ஒரு .eml கோப்பு, தேதி மற்றும் பொருளால் பெயரிடப்பட்டது. இணைப்புகள் ஒவ்வொரு மின்னஞ்சலுக்குள்ளும் இருக்கும்.
+One new .pst file with the folders, emails with their attachments, contacts and calendar items. In Outlook: File, Open & Export, Open Outlook Data File.	கோப்புறைகள், இணைப்புகளுடன் மின்னஞ்சல்கள், தொடர்புகள், நாள்காட்டி உருப்படிகளுடன் ஒரு புதிய .pst கோப்பு. Outlook-இல்: File, Open & Export, Open Outlook Data File.
+Pictures from the internet are left out, as in the reading pane.	படிக்கும் பகுதியில் உள்ளதுபோலவே இணையத்திலிருந்து வரும் படங்கள் விடப்படும்.
+Saving as PDF needs Microsoft Edge WebView2, which isn't installed (it's free from Microsoft).	PDF ஆகச் சேமிக்க Microsoft Edge WebView2 தேவை, அது நிறுவப்படவில்லை (Microsoft-இடமிருந்து இலவசம்).
+Files with the same name are numbered: "report (2).pdf". Attached emails are saved as .eml files.	ஒரே பெயருள்ள கோப்புகள் எண்ணிடப்படும்: "report (2).pdf". இணைக்கப்பட்ட மின்னஞ்சல்கள் .eml கோப்புகளாகச் சேமிக்கப்படும்.
+One .vcf file with every contact, photos included. Contact groups are kept with their members.	ஒவ்வொரு தொடர்புடனும் ஒரு .vcf கோப்பு, புகைப்படங்கள் உட்பட. தொடர்புக் குழுக்கள் அவற்றின் உறுப்பினர்களுடன் வைக்கப்படும்.
+One row per contact, ready to import into Outlook or Google Contacts. Group members are listed in the notes.	ஒவ்வொரு தொடர்புக்கும் ஒரு வரிசை, Outlook அல்லது Google Contacts-இல் இறக்கத் தயார். குழு உறுப்பினர்கள் குறிப்புகளில் பட்டியலிடப்படுவார்கள்.
+One .ics file with every calendar item: repeats, skipped and moved times, reminders, attendees and time zones are kept.	ஒவ்வொரு நாள்காட்டி உருப்படியுடனும் ஒரு .ics கோப்பு: மீண்டும் நிகழ்வுகள், தவிர்த்த மற்றும் நகர்த்திய நேரங்கள், நினைவூட்டல்கள், பங்கேற்பாளர்கள், நேர மண்டலங்கள் வைக்கப்படும்.
+One row per email. Opens in Excel and other spreadsheet programs.	ஒவ்வொரு மின்னஞ்சலுக்கும் ஒரு வரிசை. Excel மற்றும் பிற விரிதாள் நிரல்களில் திறக்கும்.
+Choose where to save	எங்கே சேமிப்பது என்று தேர்ந்தெடு
+Emails	மின்னஞ்சல்கள்
+Search results	தேடல் முடிவுகள்
+All open files	திறந்த அனைத்துக் கோப்புகளும்
+Choose where to save.	எங்கே சேமிப்பது என்று தேர்ந்தெடுக்கவும்.
+Saving as PDF needs Microsoft Edge WebView2. It's free from Microsoft: {0}	PDF ஆகச் சேமிக்க Microsoft Edge WebView2 தேவை. அது Microsoft-இடமிருந்து இலவசம்: {0}
+That folder can't be used: {0}	அந்தக் கோப்புறையைப் பயன்படுத்த முடியாது: {0}
+The emails couldn't be listed: {0}	மின்னஞ்சல்களைப் பட்டியலிட முடியவில்லை: {0}
+There's nothing there to export.	அங்கே ஏற்றுமதி செய்ய எதுவுமில்லை.
+{0}.pst	{0}.pst
+.vcf	.vcf
+.ics	.ics
+.csv	.csv
+Stop	நிறுத்து
+Exporting…	ஏற்றுமதி செய்கிறது…
+{0} items to {1}	{0} உருப்படிகள் {1}-க்கு
+{0} of {1}: {2}	{1}-இல் {0}: {2}
+{0}.pdf	{0}.pdf
+{0}: the PDF couldn't be made.	{0}: PDF-ஐ உருவாக்க முடியவில்லை.
+The PDF files couldn't be joined: {0}: {1}	PDF கோப்புகளை இணைக்க முடியவில்லை: {0}: {1}
+Export stopped	ஏற்றுமதி நிறுத்தப்பட்டது
+Export finished	ஏற்றுமதி முடிந்தது
+Export finished, with problems	ஏற்றுமதி முடிந்தது, சிக்கல்களுடன்
+{0} attachments saved from {1} emails.	{1} மின்னஞ்சல்களிலிருந்து {0} இணைப்புகள் சேமிக்கப்பட்டன.
+{0} emails listed in {1}.	{1}-இல் {0} மின்னஞ்சல்கள் பட்டியலிடப்பட்டன.
+{0} saved in {1}.	{0}, {1}-இல் சேமிக்கப்பட்டது.
+{0} listed in {1}.	{0}, {1}-இல் பட்டியலிடப்பட்டது.
+{0} read; no file was made.	{0} படிக்கப்பட்டது; கோப்பு எதுவும் உருவாக்கப்படவில்லை.
+{0} emails saved in one PDF.	{0} மின்னஞ்சல்கள் ஒரே PDF-இல் சேமிக்கப்பட்டன.
+{0} emails saved.	{0} மின்னஞ்சல்கள் சேமிக்கப்பட்டன.
+{0} couldn't be saved:	{0}-ஐச் சேமிக்க முடியவில்லை:
+Show in File Explorer	File Explorer-இல் காட்டு
+Close	மூடு
+This attached email couldn't be read.	இந்த இணைக்கப்பட்ட மின்னஞ்சலைப் படிக்க முடியவில்லை.
+"{0}" can run programs on your computer. Only open it if you trust who sent it.\n\nOpen it anyway?	"{0}" உங்கள் கணினியில் நிரல்களை இயக்கக்கூடும். அனுப்பியவரை நம்பினால் மட்டுமே திறக்கவும்.\n\nஇருந்தாலும் திறக்கவா?
+Couldn't open the attachment.\n\n{0}	இணைப்பைத் திறக்க முடியவில்லை.\n\n{0}
+Save the attachment	இணைப்பைச் சேமி
+Couldn't save the attachment.\n\n{0}	இணைப்பைச் சேமிக்க முடியவில்லை.\n\n{0}
+Choose a folder for the attachments	இணைப்புகளுக்கு ஒரு கோப்புறையைத் தேர்ந்தெடு
+Save as an email file	மின்னஞ்சல் கோப்பாகச் சேமி
+Email file	மின்னஞ்சல் கோப்பு
+Couldn't save the email.\n\n{0}	மின்னஞ்சலைச் சேமிக்க முடியவில்லை.\n\n{0}
+Saving as PDF needs Microsoft Edge WebView2, which isn't installed. It's free from Microsoft.	PDF ஆகச் சேமிக்க Microsoft Edge WebView2 தேவை, அது நிறுவப்படவில்லை. அது Microsoft-இடமிருந்து இலவசம்.
+Save as PDF	PDF ஆகச் சேமி
+PDF file	PDF கோப்பு
+Couldn't save the PDF.	PDF-ஐச் சேமிக்க முடியவில்லை.
+Subject: {0}	பொருள்: {0}
+From: {0}	அனுப்புநர்: {0}
+Sent by: {0}	அனுப்பியவர்: {0}
+Sent: {0}	அனுப்பியது: {0}
+Received: {0}	பெறப்பட்டது: {0}
+Message ID: {0}	செய்தி ID: {0}
+Type: {0}	வகை: {0}
+Size: {0}	அளவு: {0}
+This item has no internet headers (it may have been written in Outlook, or come from Exchange).	இந்த உருப்படிக்கு இணையத் தலைப்புகள் இல்லை (Outlook-இல் எழுதப்பட்டிருக்கலாம், அல்லது Exchange-இலிருந்து வந்திருக்கலாம்).
+Details	விவரங்கள்
+Where the email came from and how it travelled, as its mail servers recorded it.	மின்னஞ்சல் எங்கிருந்து வந்தது, எப்படிப் பயணித்தது, அதன் மின்னஞ்சல் சர்வர்கள் பதிவு செய்தபடி.
+Copy	நகலெடு
+Details · KUDUPST	விவரங்கள் · KUDUPST
+Open	திற
+Save as…	இப்படிச் சேமி…
+No attachments	இணைப்புகள் இல்லை
+Save all attachments…	அனைத்து இணைப்புகளையும் சேமி…
+Open this email in its own window	இந்த மின்னஞ்சலைத் தனிச் சாளரத்தில் திற
+Save this email as an email file (.eml) or a PDF	இந்த மின்னஞ்சலை மின்னஞ்சல் கோப்பாக (.eml) அல்லது PDF ஆகச் சேமி
+Email file (.eml)…	மின்னஞ்சல் கோப்பு (.eml)…
+PDF…	PDF…
+Open or save this email's attachments	இந்த மின்னஞ்சலின் இணைப்புகளைத் திற அல்லது சேமி
+Print	அச்சிடு
+Print this email	இந்த மின்னஞ்சலை அச்சிடு
+The internet headers and other details of this email	இந்த மின்னஞ்சலின் இணையத் தலைப்புகளும் பிற விவரங்களும்
+{0} - KUDUPST	{0} - KUDUPST
+OK	சரி
+Not Found	Not Found
+Blocked	தடுக்கப்பட்டது
+Open this link in your web browser?\n\n{0}	இந்த இணைப்பை உங்கள் உலாவியில் திறக்கவா?\n\n{0}
+Show pictures	படங்களைக் காட்டு
+Choose an email to read it here.	இங்கே படிக்க ஒரு மின்னஞ்சலைத் தேர்ந்தெடுக்கவும்.
+Install Microsoft Edge WebView2 (free, from Microsoft) to see emails as they were designed. Showing the text only.	மின்னஞ்சல்களை வடிவமைக்கப்பட்டபடி பார்க்க Microsoft Edge WebView2-ஐ நிறுவுங்கள் (இலவசம், Microsoft-இடமிருந்து). உரை மட்டும் காட்டப்படுகிறது.
+Pictures from the internet are blocked, so the sender can't tell you've opened this email.	இணையத்திலிருந்து வரும் படங்கள் தடுக்கப்படுகின்றன, எனவே நீங்கள் இந்த மின்னஞ்சலைத் திறந்தது அனுப்பியவருக்குத் தெரியாது.
+From:	அனுப்புநர்:
+Date:	தேதி:
+To:	பெறுநர்:
+Cc:	Cc:
+Attachment:	இணைப்பு:
+document.body ? document.body.innerText : ''	document.body ? document.body.innerText : ''
+KUDUPST PDF	KUDUPST PDF
+Search emails	மின்னஞ்சல்களில் தேடு
+With attachments	இணைப்புகளுடன்
+Show system folders	கணினிக் கோப்புறைகளைக் காட்டு
+Look deeper for deleted items	நீக்கப்பட்ட உருப்படிகளை ஆழமாகத் தேடு
+Open…	திற…
+Open a .pst, .ost, .msg or .eml file, as well as the ones open now (Ctrl+O)	இப்போது திறந்திருப்பவற்றுடன் ஒரு .pst, .ost, .msg அல்லது .eml கோப்பையும் திற (Ctrl+O)
+Save emails as email files, PDF, attachments only, or a list for Excel	மின்னஞ்சல்களை மின்னஞ்சல் கோப்புகள், PDF, இணைப்புகள் மட்டும், அல்லது Excel-க்கான பட்டியலாகச் சேமி
+Settings	அமைப்புகள்
+About	பற்றி
+Folders	கோப்புறைகள்
+Reads the whole file for what's left of deleted items. Takes longer on big files; some may be only partly there.	நீக்கப்பட்ட உருப்படிகளில் மீதமுள்ளவற்றுக்காக முழுக் கோப்பையும் படிக்கும். பெரிய கோப்புகளில் அதிக நேரம் எடுக்கும்; சில பகுதியாக மட்டுமே இருக்கலாம்.
+Close this file	இந்தக் கோப்பை மூடு
+Close the file shown (the others stay open)	காட்டப்படும் கோப்பை மூடு (மற்றவை திறந்தே இருக்கும்)
+Close all	அனைத்தையும் மூடு
+Close every open file	திறந்த ஒவ்வொரு கோப்பையும் மூடு
+Words to look for in the emails: subject, sender, recipients, text and attachment names	மின்னஞ்சல்களில் தேட வேண்டிய சொற்கள்: பொருள், அனுப்புநர், பெறுநர்கள், உரை, இணைப்புப் பெயர்கள்
+Search	தேடு
+This file	இந்தக் கோப்பு
+This folder	இந்தக் கோப்புறை
+Where to look	எங்கே தேடுவது
+Everything	அனைத்தும்
+What to look in	எதில் தேடுவது
+Dates and attachments	தேதிகளும் இணைப்புகளும்
+Filters	வடிகட்டிகள்
+to	வரை
+Clear	அழி
+Sort the list	பட்டியலை வரிசைப்படுத்து
+{0} {1} is available	{0} {1} கிடைக்கிறது
+Open an Outlook data file	Outlook தரவுக் கோப்பைத் திற
+PST and OST files, and single emails saved as .msg or .eml. Outlook isn't needed, and the file is only read, never changed.	PST, OST கோப்புகளும் .msg அல்லது .eml ஆகச் சேமித்த தனி மின்னஞ்சல்களும். Outlook தேவையில்லை, கோப்பு படிக்க மட்டுமே செய்யப்படும், ஒருபோதும் மாற்றப்படாது.
+Open a file…	ஒரு கோப்பைத் திற…
+or drop it on this window	அல்லது இந்தச் சாளரத்தில் இழுத்து விடுங்கள்
+Opened recently	சமீபத்தில் திறந்தவை
+Nothing opened yet	இதுவரை எதுவும் திறக்கப்படவில்லை
+Clear this list	இந்தப் பட்டியலை அழி
+Open an Outlook data file or an email	Outlook தரவுக் கோப்பையோ மின்னஞ்சலையோ திற
+Outlook files and emails	Outlook கோப்புகளும் மின்னஞ்சல்களும்
+Outlook data files (*.pst, *.ost)	Outlook தரவுக் கோப்புகள் (*.pst, *.ost)
+Emails (*.msg, *.eml)	மின்னஞ்சல்கள் (*.msg, *.eml)
+That's a folder. Choose a .pst, .ost, .msg or .eml file.	இது ஒரு கோப்புறை. ஒரு .pst, .ost, .msg அல்லது .eml கோப்பைத் தேர்ந்தெடுக்கவும்.
+Couldn't open "{0}".\n\n{1}	"{0}"-ஐத் திறக்க முடியவில்லை.\n\n{1}
+{0} files	{0} கோப்புகள்
+{0} files open	{0} கோப்புகள் திறந்துள்ளன
+Close "{0}"	"{0}"-ஐ மூடு
+Close the single emails	தனி மின்னஞ்சல்களை மூடு
+Close all files	அனைத்துக் கோப்புகளையும் மூடு
+Search is limited: the search index of {0} couldn't be made ({1})	தேடல் வரம்புக்குட்பட்டது: {0}-இன் தேடல் அட்டவணையை உருவாக்க முடியவில்லை ({1})
+Couldn't finish the search index: {0}	தேடல் அட்டவணையை முடிக்க முடியவில்லை: {0}
+Search ready · {0} items · still making the index of {1}	தேடல் தயார் · {0} உருப்படிகள் · {1}-இன் அட்டவணை இன்னும் உருவாக்கப்படுகிறது
+Search ready · {0} items here, {1} in all open files	தேடல் தயார் · இங்கே {0} உருப்படிகள், திறந்த அனைத்துக் கோப்புகளிலும் {1}
+Search ready · {0} items	தேடல் தயார் · {0} உருப்படிகள்
+Making the search index of {0}	{0}-இன் தேடல் அட்டவணை உருவாக்கப்படுகிறது
+Looking through the whole file…	முழுக் கோப்பும் தேடப்படுகிறது…
+Looking through the whole file… {0}	முழுக் கோப்பும் தேடப்படுகிறது… {0}
+Stopped looking.	தேடுவது நிறுத்தப்பட்டது.
+Couldn't look through the whole file: {0}	முழுக் கோப்பையும் தேட முடியவில்லை: {0}
+Stop looking	தேடுவதை நிறுத்து
+Looked through the whole file: no deleted items left in it.	முழுக் கோப்பும் தேடப்பட்டது: அதில் நீக்கப்பட்ட உருப்படிகள் எதுவும் மீதமில்லை.
+Looked through the whole file: {0} found ({1} only partly).	முழுக் கோப்பும் தேடப்பட்டது: {0} கிடைத்தன ({1} பகுதியாக மட்டும்).
+Looked through the whole file: {0} found.	முழுக் கோப்பும் தேடப்பட்டது: {0} கிடைத்தன.
+deleted item	நீக்கப்பட்ட உருப்படி
+Some folders of {0} couldn't be read: {1}	{0}-இன் சில கோப்புறைகளைப் படிக்க முடியவில்லை: {1}
+Single emails	தனி மின்னஞ்சல்கள்
+1 email file	1 மின்னஞ்சல் கோப்பு
+{0} email files	{0} மின்னஞ்சல் கோப்புகள்
+Reading the folder…	கோப்புறை படிக்கப்படுகிறது…
+This folder couldn't be read: {0}	இந்தக் கோப்புறையைப் படிக்க முடியவில்லை: {0}
+A search folder: Outlook keeps its results elsewhere, so it has nothing to show here.	ஒரு தேடல் கோப்புறை: Outlook அதன் முடிவுகளை வேறு இடத்தில் வைக்கிறது, எனவே இங்கே காட்ட எதுவுமில்லை.
+{0} in {1} ({2})	{1}-இல் {0} ({2})
+{0} in {1}	{1}-இல் {0}
+Searching…	தேடுகிறது…
+Single emails › {0}	தனி மின்னஞ்சல்கள் › {0}
+The search didn't work: {0}	தேடல் வேலை செய்யவில்லை: {0}
+all {0} open files	திறந்த அனைத்து {0} கோப்புகளும்
+the single emails	தனி மின்னஞ்சல்கள்
+Nothing found	எதுவும் கிடைக்கவில்லை
+1 item found	1 உருப்படி கிடைத்தது
+{0} items found	{0} உருப்படிகள் கிடைத்தன
+so far (the search index is still being made)	இதுவரை (தேடல் அட்டவணை இன்னும் உருவாக்கப்படுகிறது)
+Newest first	புதியவை முதலில்
+Oldest first	பழையவை முதலில்
+Largest first	பெரியவை முதலில்
+Name	பெயர்
+Contacts	தொடர்புகள்
+Calendar	நாள்காட்டி
+{0} selected	{0} தேர்ந்தெடுக்கப்பட்டது
+This item couldn't be read: {0}	இந்த உருப்படியைப் படிக்க முடியவில்லை: {0}
+This item couldn't be read.\n\n{0}	இந்த உருப்படியைப் படிக்க முடியவில்லை.\n\n{0}
+Open in its own window	தனிச் சாளரத்தில் திற
+Export the {0} selected…	தேர்ந்தெடுத்த {0}-ஐ ஏற்றுமதி செய்…
+Export…	ஏற்றுமதி செய்…
+Settings · KUDUPST	அமைப்புகள் · KUDUPST
+Appearance	தோற்றம்
+Same as Windows	Windows போலவே
+Language	மொழி
+Privacy	தனியுரிமை
+Always show pictures from the internet in emails	மின்னஞ்சல்களில் இணையப் படங்களை எப்போதும் காட்டு
+Off: they're blocked until you click "Show pictures", so senders can't tell you opened their email.	அணைக்கப்பட்டுள்ளது: "படங்களைக் காட்டு" கிளிக் செய்யும் வரை அவை தடுக்கப்படும், எனவே நீங்கள் மின்னஞ்சலைத் திறந்தது அனுப்பியவருக்குத் தெரியாது.
+File Explorer	File Explorer
+Add "Open with KUDUPST" to the right-click menu of .pst, .ost, .msg and .eml files	.pst, .ost, .msg, .eml கோப்புகளின் வலது கிளிக் மெனுவில் "KUDUPST மூலம் திற" சேர்
+Open these files in KUDUPST when they're double-clicked	இருமுறை கிளிக் செய்யும்போது இந்தக் கோப்புகளை KUDUPST-இல் திற
+For your Windows account only. If you chose another program in Windows' "Open with", Windows keeps that choice. On Windows 11 the menu is under "Show more options".	உங்கள் Windows கணக்குக்கு மட்டும். Windows-இன் "Open with"-இல் வேறு நிரலைத் தேர்ந்தெடுத்திருந்தால், Windows அந்தத் தேர்வை வைத்திருக்கும். Windows 11-இல் மெனு "மேலும் விருப்பங்களைக் காட்டு" கீழ் இருக்கும்.
+Search indexes use {0} in your AppData folder. They're never stored next to your files.	தேடல் அட்டவணைகள் உங்கள் AppData கோப்புறையில் {0} பயன்படுத்துகின்றன. அவை ஒருபோதும் உங்கள் கோப்புகளுக்கு அருகில் சேமிக்கப்படாது.
+Delete all search indexes	அனைத்துத் தேடல் அட்டவணைகளையும் நீக்கு
+Delete the search indexes? They're made again when you next open a file.	தேடல் அட்டவணைகளை நீக்கவா? அடுத்த முறை கோப்பைத் திறக்கும்போது மீண்டும் உருவாக்கப்படும்.
+Some indexes are in use and weren't deleted.\n\n{0}	சில அட்டவணைகள் பயன்பாட்டில் உள்ளதால் நீக்கப்படவில்லை.\n\n{0}
+Updates	புதுப்பிப்புகள்
+Check for a new KUDUPST version when it starts	தொடங்கும்போது புதிய KUDUPST பதிப்பைச் சரிபார்
+Only asks GitHub for the latest version number. Nothing is downloaded without asking.	சமீபத்திய பதிப்பு எண்ணை மட்டுமே GitHub-இடம் கேட்கிறது. கேட்காமல் எதுவும் பதிவிறக்கப்படாது.
+About KUDUPST	KUDUPST பற்றி
+Password	கடவுச்சொல்
+That's not the password.	அது கடவுச்சொல் அல்ல.
+Forgot the password?	கடவுச்சொல் மறந்துவிட்டதா?
+Outlook's password only stops Outlook from opening the file; the emails in it aren't locked with it, so KUDUPST can read them anyway.\n\nOnly do this with your own files, or files you're allowed to read.\n\nOpen it without the password?	Outlook-இன் கடவுச்சொல் Outlook கோப்பைத் திறப்பதை மட்டுமே தடுக்கிறது; அதிலுள்ள மின்னஞ்சல்கள் அதனால் பூட்டப்படவில்லை, எனவே KUDUPST அவற்றைப் படிக்க முடியும்.\n\nஉங்கள் சொந்தக் கோப்புகள், அல்லது படிக்க அனுமதி உள்ள கோப்புகளுடன் மட்டுமே இதைச் செய்யுங்கள்.\n\nகடவுச்சொல் இல்லாமல் திறக்கவா?
+This file has a password	இந்தக் கோப்புக்குக் கடவுச்சொல் உள்ளது
+"{0}" was given a password in Outlook. Type it to open the file.	"{0}"-க்கு Outlook-இல் கடவுச்சொல் கொடுக்கப்பட்டது. கோப்பைத் திறக்க அதைத் தட்டச்சு செய்யவும்.
+Password · KUDUPST	கடவுச்சொல் · KUDUPST
+KUDUPST	KUDUPST
+Version {0} · Read, search and export Outlook files	பதிப்பு {0} · Outlook கோப்புகளைப் படி, தேடு, ஏற்றுமதி செய்
+Azeem, with Claude and	Azeem, with Claude and
+Made by	Made by
+Licence	உரிமம்
+MIT · free and open source	MIT · இலவசம், திறந்த மூலம்
+View	பார்
+Source code	மூலக் குறியீடு
+Reading files	கோப்புகளைப் படித்தல்
+Its own reader for Outlook PST and OST files, .msg and .eml emails	Outlook PST, OST கோப்புகளுக்கும் .msg, .eml மின்னஞ்சல்களுக்கும் சொந்தப் படிப்பான்
+Showing emails	மின்னஞ்சல்களைக் காட்டுதல்
+Microsoft Edge WebView2 {0}	Microsoft Edge WebView2 {0}
+Text only (Microsoft Edge WebView2 isn't installed)	உரை மட்டும் (Microsoft Edge WebView2 நிறுவப்படவில்லை)
+Third-party	மூன்றாம் தரப்பு
+Third-party notices	மூன்றாம் தரப்பு அறிவிப்புகள்
+KUDUPST only reads your files; it never changes them. Search indexes are kept in your AppData folder. Nothing is sent anywhere.	KUDUPST உங்கள் கோப்புகளைப் படிக்க மட்டுமே செய்யும்; ஒருபோதும் மாற்றாது. தேடல் அட்டவணைகள் உங்கள் AppData கோப்புறையில் வைக்கப்படும். எதுவும் எங்கும் அனுப்பப்படாது.
+Check for updates	புதுப்பிப்புகளைச் சரிபார்
+Couldn't find any published version yet.	இன்னும் வெளியிடப்பட்ட பதிப்பு எதுவும் கிடைக்கவில்லை.
+KUDUPST {0} is available. Open the download page?	KUDUPST {0} கிடைக்கிறது. பதிவிறக்கப் பக்கத்தைத் திறக்கவா?
+You have the latest version.	உங்களிடம் சமீபத்திய பதிப்பு உள்ளது.
+Couldn't check for updates. Check your internet connection and try again.	புதுப்பிப்புகளைச் சரிபார்க்க முடியவில்லை. இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.
+Count	எண்ணிக்கை
+(no name)	(பெயர் இல்லை)
+.msg and .eml files open on their own	.msg, .eml கோப்புகள் தனியாகத் திறக்கும்
+{0} items, {1} not read	{0} உருப்படிகள், {1} படிக்கப்படவில்லை
+All day, {0} days	நாள் முழுவதும், {0} நாட்கள்
+All day	நாள் முழுவதும்
+Partial	பகுதி
+(no sender)	(அனுப்புநர் இல்லை)
+(repeats)	(மீண்டும் நிகழும்)
+In: {0}	இதில்: {0}
+Deleted, and only partly found	நீக்கப்பட்டது, பகுதியாக மட்டும் கண்டுபிடிக்கப்பட்டது
+Deleted (found inside the file)	நீக்கப்பட்டது (கோப்புக்குள் கண்டுபிடிக்கப்பட்டது)
+Was in {0}	{0}-இல் இருந்தது
+{0} ran into a problem it couldn't get past, and has to close.	{0} கடக்க முடியாத ஒரு சிக்கலைச் சந்தித்தது, மூட வேண்டியுள்ளது.
+{0} contact	{0} தொடர்பு
+{0} contacts	{0} தொடர்புகள்
+{0} calendar item	{0} நாள்காட்டி உருப்படி
+{0} calendar items	{0} நாள்காட்டி உருப்படிகள்
+{0} item	{0} உருப்படி
+{0} items	{0} உருப்படிகள்
+{0} deleted item	{0} நீக்கப்பட்ட உருப்படி
+{0} deleted items	{0} நீக்கப்பட்ட உருப்படிகள்
