@@ -42,7 +42,7 @@ namespace Kudupst.Views
     }
 
     /// <summary>What a row of the folder list is: a folder, an open file (above its folders), or the single emails.</summary>
-    public enum FolderRowKind { Folder, File, Singles }
+    public enum FolderRowKind { Folder, File, Singles, Duplicates }
 
     /// <summary>A row in the folder list.</summary>
     public sealed class FolderRow : RowBase
@@ -61,18 +61,20 @@ namespace Kudupst.Views
         /// <summary>The open file the row belongs to (none for "Single emails").</summary>
         public OpenedFile File { get; set; }
 
-        /// <summary>For "Single emails": how many.</summary>
+        /// <summary>For "Single emails": how many; for "Duplicate emails": how many copies.</summary>
         public int Count { get; set; }
 
         /// <summary>True for a file's row.</summary>
         public bool IsFile => Type == FolderRowKind.File;
         /// <summary>True for the single emails' row.</summary>
         public bool IsSingles => Type == FolderRowKind.Singles;
+        /// <summary>True for the duplicate emails' row.</summary>
+        public bool IsDuplicates => Type == FolderRowKind.Duplicates;
 
         // Rows are drawn from templates, so their own words are put into the language here (names of folders stay as they are).
-        public string Name => IsFile ? File.Name : IsSingles ? Lang.T("Single emails") : Folder.Name.Length > 0 ? Folder.Name : Lang.T("(no name)");
+        public string Name => IsFile ? File.Name : IsSingles ? Lang.T("Single emails") : IsDuplicates ? Lang.T("Duplicate emails") : Folder.Name.Length > 0 ? Folder.Name : Lang.T("(no name)");
         /// <summary>Files' rows in bold.</summary>
-        public FontWeight NameWeight => IsFile || IsSingles ? FontWeights.SemiBold : FontWeights.Normal;
+        public FontWeight NameWeight => IsFile || IsSingles || IsDuplicates ? FontWeights.SemiBold : FontWeights.Normal;
         /// <summary>Moves the row in by its depth.</summary>
         public Thickness Indent => new Thickness(4 + Depth * 16, 0, 0, 0);
         /// <summary>The little arrow for opening a folder.</summary>
@@ -86,6 +88,7 @@ namespace Kudupst.Views
             {
                 if (IsFile) return "IconFile";
                 if (IsSingles) return "IconMail";
+                if (IsDuplicates) return "IconCopy";
                 var c = Folder.ContainerClass.ToUpperInvariant();
                 if (Folder.Nid == Recovery.FolderNid) return "IconTrash";
                 if (c.StartsWith("IPF.APPOINTMENT")) return "IconCalendar";
@@ -97,11 +100,11 @@ namespace Kudupst.Views
         }
 
         /// <summary>How many items (or unread).</summary>
-        public string CountText => IsSingles ? Count.ToString("N0", CultureInfo.CurrentCulture) : IsFile ? string.Empty : Folder.UnreadCount > 0 ? Folder.UnreadCount.ToString("N0", CultureInfo.CurrentCulture) : Folder.ItemCount > 0 ? Folder.ItemCount.ToString("N0", CultureInfo.CurrentCulture) : string.Empty;
+        public string CountText => IsSingles || IsDuplicates ? Count.ToString("N0", CultureInfo.CurrentCulture) : IsFile ? string.Empty : Folder.UnreadCount > 0 ? Folder.UnreadCount.ToString("N0", CultureInfo.CurrentCulture) : Folder.ItemCount > 0 ? Folder.ItemCount.ToString("N0", CultureInfo.CurrentCulture) : string.Empty;
         /// <summary>Bold when some are unread.</summary>
         public FontWeight CountWeight => Folder.UnreadCount > 0 ? FontWeights.SemiBold : FontWeights.Normal;
         /// <summary>Its path, or what it is.</summary>
-        public string Tip => IsFile ? File.Path : IsSingles ? Lang.T(".msg and .eml files open on their own") : Folder.UnreadCount > 0 ? Lang.T("{0} items, {1} not read", Folder.ItemCount.ToString("N0"), Folder.UnreadCount.ToString("N0")) : Format.Count(Folder.ItemCount, "item");
+        public string Tip => IsFile ? File.Path : IsSingles ? Lang.T(".msg and .eml files open on their own") : IsDuplicates ? Lang.T("Copies of emails kept more than once in the open files") : Folder.UnreadCount > 0 ? Lang.T("{0} items, {1} not read", Folder.ItemCount.ToString("N0"), Folder.UnreadCount.ToString("N0")) : Format.Count(Folder.ItemCount, "item");
     }
 
     /// <summary>An item in the mail list.</summary>

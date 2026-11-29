@@ -600,6 +600,61 @@ namespace Kudupst.Views
                 Screenshots.All("Open files came back");
                 main.CloseAll();
             });
+            await Step("Duplicate emails", async () =>
+            {
+                main.CloseAll();
+                // Two PST files with copies: one email three times in the first file and once in the second, one (with no
+                // message ID) twice, and one that isn't copied.
+                MailItem M(string subject, string id, string body) => new MailItem
+                {
+                    Subject = subject, From = new MailAddress("Ann", "ann@example.com"), MessageId = id,
+                    Sent = new DateTime(2024, 3, 4, 10, 20, 30, DateTimeKind.Utc), LoadBody = () => new MailBody { Text = body }
+                };
+                var report = M("Quarterly report", "<report@mail.example.com>", "The numbers are in.");
+                var photos = M("Photos", string.Empty, "Here are the photos from Saturday.");
+                var other = M("Something else", "<other@mail.example.com>", "Not a copy.");
+                ExportItem I(MailItem m, string folder) => new ExportItem { Load = () => m, FolderPath = folder, Subject = m.Subject, Date = m.Date };
+                var first = Path.Combine(_temp, "copies.pst");
+                var second = Path.Combine(_temp, "copies-too.pst");
+                var made = Exporter.Run(new List<ExportItem> { I(report, "Inbox"), I(photos, "Inbox"), I(other, "Inbox"), I(report, "Archive"), I(photos, "Archive"), I(report, "Old mail") },
+                    new ExportOptions { Format = ExportFormat.Pst, Destination = first }, null, default);
+                var made2 = Exporter.Run(new List<ExportItem> { I(report, "Inbox") }, new ExportOptions { Format = ExportFormat.Pst, Destination = second }, null, default);
+                Expect(made.Problems.Count == 0 && made2.Problems.Count == 0 && File.Exists(first) && File.Exists(second), "two PST files with copies made");
+                Expect(main.OpenFile(first) && main.OpenFile(second), "both opened");
+                await main.FindDuplicates();
+                Expect(main.DuplicateCopies == 4, "4 copies found (3 of the report, 1 of the photos), got " + main.DuplicateCopies);
+                Expect(main.DuplicateGroups.Count == 2, "of 2 emails");
+                var row = main.FolderRows.LastOrDefault();
+                Expect(row != null && row.IsDuplicates && row.Count == 4, "\"Duplicate emails\" at the end of the folder list, with the number of copies");
+                await Wait(() => main.ShowingDuplicates && main.Rows.Count == 4, 30, "the copies listed");
+                Expect(main.Rows.Count(r => r.Subject == "Quarterly report") == 3 && main.Rows.Count(r => r.Subject == "Photos") == 1, "the copies of each");
+                Expect(main.Rows.Any(r => r.File.Path == second), "a copy in the other file");
+                Expect(main.Rows.All(r => r.FolderName.Contains("a copy of the one in")), "each says where the one kept is: " + main.Rows[0].FolderName);
+                await ShowRow(main, "Photos");
+                Screenshots.All("Duplicate emails");
+
+                // Exporting from a folder: copies are left out unless the tick is taken off.
+                main.GoTo(main.Files[0]);
+                await Wait(() => !main.ShowingDuplicates && main.CurrentFolder != null, 30, "a folder shown again");
+                var w = new ExportWindow(main);
+                OffScreen(w);
+                w.Show();
+                Pump();
+                Expect(w.LeavesOutDuplicates, "\"Leave out duplicate emails\" is ticked once copies were found");
+                Screenshots.One(w, "Export leaving out duplicate emails");
+                w.Close();
+                var items = main.AllFilesItems();
+                Expect(items.Count == 7, "7 emails in the two files, got " + items.Count);
+                var result = await Export(main, items, new ExportOptions { Format = ExportFormat.Csv, Destination = Path.Combine(_temp, "without copies.csv"), LeaveOutDuplicates = true });
+                Expect(result.LeftOutDuplicates == 4 && result.Exported == 3 && result.Problems.Count == 0, $"one of each exported ({result.Exported}), copies left out ({result.LeftOutDuplicates})");
+                var lines = File.ReadAllLines(Path.Combine(_temp, "without copies.csv"));
+                Expect(lines.Count(l => l.Contains("Quarterly report")) == 1, "the report once in the list");
+
+                // Closing a file: what was found no longer fits, so it's forgotten.
+                main.CloseFile(main.Files.First(f => f.Path == second));
+                Expect(main.DuplicateCopies == 0 && !main.FolderRows.Any(r => r.IsDuplicates), "forgotten when a file is closed");
+                main.CloseAll();
+            });
         }
 
         // ================================================================== helpers

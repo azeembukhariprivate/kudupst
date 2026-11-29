@@ -91,6 +91,13 @@ The build fails when a copy differs from kudu-common. App-specific details go in
   Microsoft's document can't be reached from the build container and Outlook can't be run in tests, so the checks are:
   our own reader, plus `readpst` and `pffexport` by hand. The map pages for files over about 32 MB (and 2 GB) are placed
   as the specification was remembered; no Outlook-made file that big was at hand to compare.
+- Duplicate emails (1.7): `Core/Duplicates.cs` (`KeyOf`: the message ID, else a SHA-256 of sender, sent time to the second,
+  subject, text with spaces made alike and attachment names and sizes; only emails and meeting requests; `Group` keeps the
+  first one found; `LeaveOut`), `PstStore.DuplicateKey` (reads only the item's properties unless it has no message ID;
+  null for found deleted items), `Exporter.LeaveOutDuplicates`. `Views/MainWindow.Duplicates.cs`: "Find duplicate emails"
+  under the folder list looks through every open file in the background, the copies are listed under a made-up
+  "Duplicate emails" row at the end (`FolderRowKind.Duplicates`), forgotten when a file is opened or closed. The export
+  window's "Leave out duplicate emails" (ticked once copies were found) leaves them out in `ExportWindow.Run`.
 - Other languages (1.5): the shared `Lang`/`LangUi` (kudu-common) put each window into the chosen language as it's shown.
   The list rows (`Views/Rows.cs`) and the email header (`MailHtml`: labels, reminder times, contact and meeting rows)
   call `Lang.T` in code; export and search summaries are whole sentences. What goes into exported files for other programs

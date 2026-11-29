@@ -581,3 +581,23 @@ Was in {0}	{0}-ൽ ആയിരുന്നു
 {0} items	{0} ഇനങ്ങൾ
 {0} deleted item	ഇല്ലാതാക്കിയ {0} ഇനം
 {0} deleted items	ഇല്ലാതാക്കിയ {0} ഇനങ്ങൾ
+Leave out duplicate emails (keep one of each)	ഡ്യൂപ്ലിക്കേറ്റ് ഇമെയിലുകൾ ഒഴിവാക്കുക (ഓരോന്നിന്റെയും ഒന്ന് സൂക്ഷിക്കുക)
+Every email kept more than once is saved only once: the first one found. The files you opened aren't changed.	ഒന്നിലധികം തവണ സൂക്ഷിച്ച ഓരോ ഇമെയിലും ഒരിക്കൽ മാത്രം സേവ് ചെയ്യും: ആദ്യം കണ്ടെത്തിയത്. നിങ്ങൾ തുറന്ന ഫയലുകൾ മാറ്റില്ല.
+The copies listed ({0})	പട്ടികയിലെ പകർപ്പുകൾ ({0})
+Duplicate emails	ഡ്യൂപ്ലിക്കേറ്റ് ഇമെയിലുകൾ
+Looking for duplicate emails… {0} of {1}	ഡ്യൂപ്ലിക്കേറ്റ് ഇമെയിലുകൾ തിരയുന്നു… {1}-ൽ {0}
+1 duplicate email was left out (one of each is saved).	1 ഡ്യൂപ്ലിക്കേറ്റ് ഇമെയിൽ ഒഴിവാക്കി (ഓരോന്നിന്റെയും ഒന്ന് സേവ് ചെയ്തു).
+{0} duplicate emails were left out (one of each is saved).	{0} ഡ്യൂപ്ലിക്കേറ്റ് ഇമെയിലുകൾ ഒഴിവാക്കി (ഓരോന്നിന്റെയും ഒന്ന് സേവ് ചെയ്തു).
+Find duplicate emails	ഡ്യൂപ്ലിക്കേറ്റ് ഇമെയിലുകൾ കണ്ടെത്തുക
+Stop looking for duplicates	ഡ്യൂപ്ലിക്കേറ്റുകൾ തിരയുന്നത് നിർത്തുക
+Looking for duplicate emails…	ഡ്യൂപ്ലിക്കേറ്റ് ഇമെയിലുകൾ തിരയുന്നു…
+Stopped looking for duplicate emails.	ഡ്യൂപ്ലിക്കേറ്റ് ഇമെയിലുകൾ തിരയുന്നത് നിർത്തി.
+The duplicate emails couldn't be looked for: {0}	ഡ്യൂപ്ലിക്കേറ്റ് ഇമെയിലുകൾ തിരയാൻ കഴിഞ്ഞില്ല: {0}
+{0} · a copy of the one in {1}	{0} · {1}-ലുള്ളതിന്റെ പകർപ്പ്
+No duplicate emails in the {0} open files.	തുറന്ന {0} ഫയലുകളിൽ ഡ്യൂപ്ലിക്കേറ്റ് ഇമെയിലുകൾ ഇല്ല.
+No duplicate emails in this file.	ഈ ഫയലിൽ ഡ്യൂപ്ലിക്കേറ്റ് ഇമെയിലുകൾ ഇല്ല.
+1 copy of 1 email ({0}). The files aren't changed; copies can be left out when exporting.	1 ഇമെയിലിന്റെ 1 പകർപ്പ് ({0}). ഫയലുകൾ മാറ്റില്ല; എക്സ്പോർട്ട് ചെയ്യുമ്പോൾ പകർപ്പുകൾ ഒഴിവാക്കാം.
+{0} copies of 1 email ({1}). The files aren't changed; copies can be left out when exporting.	1 ഇമെയിലിന്റെ {0} പകർപ്പുകൾ ({1}). ഫയലുകൾ മാറ്റില്ല; എക്സ്പോർട്ട് ചെയ്യുമ്പോൾ പകർപ്പുകൾ ഒഴിവാക്കാം.
+{0} copies of {1} emails ({2}). The files aren't changed; copies can be left out when exporting.	{1} ഇമെയിലുകളുടെ {0} പകർപ്പുകൾ ({2}). ഫയലുകൾ മാറ്റില്ല; എക്സ്പോർട്ട് ചെയ്യുമ്പോൾ പകർപ്പുകൾ ഒഴിവാക്കാം.
+Copies of emails kept more than once in the open files	തുറന്ന ഫയലുകളിൽ ഒന്നിലധികം തവണ സൂക്ഷിച്ച ഇമെയിലുകളുടെ പകർപ്പുകൾ
+Looks through every open file for emails kept more than once. Nothing is changed in the files.	ഒന്നിലധികം തവണ സൂക്ഷിച്ച ഇമെയിലുകൾക്കായി തുറന്ന ഓരോ ഫയലും നോക്കുന്നു. ഫയലുകളിൽ ഒന്നും മാറ്റില്ല.

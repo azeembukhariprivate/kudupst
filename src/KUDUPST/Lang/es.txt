@@ -581,3 +581,23 @@ Was in {0}	Estaba en {0}
 {0} items	{0} elementos
 {0} deleted item	{0} elemento eliminado
 {0} deleted items	{0} elementos eliminados
+Leave out duplicate emails (keep one of each)	Omitir los correos duplicados (guardar uno de cada)
+Every email kept more than once is saved only once: the first one found. The files you opened aren't changed.	Cada correo guardado más de una vez se guarda solo una vez: el primero encontrado. Los archivos que abriste no se modifican.
+The copies listed ({0})	Las copias de la lista ({0})
+Duplicate emails	Correos duplicados
+Looking for duplicate emails… {0} of {1}	Buscando correos duplicados… {0} de {1}
+1 duplicate email was left out (one of each is saved).	Se omitió 1 correo duplicado (se guarda uno de cada).
+{0} duplicate emails were left out (one of each is saved).	Se omitieron {0} correos duplicados (se guarda uno de cada).
+Find duplicate emails	Buscar correos duplicados
+Stop looking for duplicates	Dejar de buscar duplicados
+Looking for duplicate emails…	Buscando correos duplicados…
+Stopped looking for duplicate emails.	Se dejó de buscar correos duplicados.
+The duplicate emails couldn't be looked for: {0}	No se pudieron buscar los correos duplicados: {0}
+{0} · a copy of the one in {1}	{0} · una copia del que está en {1}
+No duplicate emails in the {0} open files.	No hay correos duplicados en los {0} archivos abiertos.
+No duplicate emails in this file.	No hay correos duplicados en este archivo.
+1 copy of 1 email ({0}). The files aren't changed; copies can be left out when exporting.	1 copia de 1 correo ({0}). Los archivos no se modifican; las copias se pueden omitir al exportar.
+{0} copies of 1 email ({1}). The files aren't changed; copies can be left out when exporting.	{0} copias de 1 correo ({1}). Los archivos no se modifican; las copias se pueden omitir al exportar.
+{0} copies of {1} emails ({2}). The files aren't changed; copies can be left out when exporting.	{0} copias de {1} correos ({2}). Los archivos no se modifican; las copias se pueden omitir al exportar.
+Copies of emails kept more than once in the open files	Copias de correos guardados más de una vez en los archivos abiertos
+Looks through every open file for emails kept more than once. Nothing is changed in the files.	Revisa cada archivo abierto en busca de correos guardados más de una vez. No se modifica nada en los archivos.

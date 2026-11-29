@@ -41,10 +41,19 @@ namespace Kudupst.Views
         private readonly CheckBox _combine = new CheckBox { Content = "Put all emails in one PDF file (with a bookmark for each)" };
         /// <summary>Keep pictures inside the emails (PDF).</summary>
         private readonly CheckBox _inline = new CheckBox { Content = "Also save pictures that are part of the email text (logos and the like)" };
+        /// <summary>Leave out every copy of an email kept more than once.</summary>
+        private readonly CheckBox _leaveOutCopies = new CheckBox
+        {
+            Content = "Leave out duplicate emails (keep one of each)",
+            ToolTip = "Every email kept more than once is saved only once: the first one found. The files you opened aren't changed."
+        };
         /// <summary>What went wrong.</summary>
         private readonly TextBlock _error = Ui.Text(string.Empty, 12.5, "BadText", wrap: true);
         /// <summary>Stops saving.</summary>
         private CancellationTokenSource _cancel;
+
+        /// <summary>For the self-test: true when copies of emails are to be left out.</summary>
+        public bool LeavesOutDuplicates => _leaveOutCopies.IsChecked == true;
 
         /// <summary>For the self-test: the export result, and a way to run it without the window.</summary>
         public ExportResult Result { get; private set; }
@@ -67,7 +76,9 @@ namespace Kudupst.Views
             Dialogs.Prepare(this, "Export · KUDUPST", main);
             _kind = KindOf(main);
             _format = _kind == MainWindow.ListKind.Contacts ? ExportFormat.Vcard : _kind == MainWindow.ListKind.Calendar ? ExportFormat.Ics : ExportFormat.Eml;
-            _scope = scope ?? (main.SelectedRows.Count > 1 ? ExportScope.Selected : main.Source.IsDataFile ? ExportScope.Folder : ExportScope.Selected);
+            _scope = scope ?? (main.SelectedRows.Count > 1 ? ExportScope.Selected : main.ShowingDuplicates ? ExportScope.Listed : main.Source.IsDataFile ? ExportScope.Folder : ExportScope.Selected);
+            // On when copies were found in the open files (not when the copies themselves are being exported).
+            _leaveOutCopies.IsChecked = main.DuplicateCopies > 0 && !main.ShowingDuplicates;
             _destination.Text = Settings.LastExportFolder.Length > 0 && Directory.Exists(Settings.LastExportFolder)
                 ? Settings.LastExportFolder
                 : Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments);
@@ -141,6 +152,7 @@ namespace Kudupst.Views
             var options = new List<(ExportScope, string)>();
             var one = Noun == "calendar items" ? "calendar item" : Noun == "contacts" ? "contact" : "email";
             if (selected > 0) options.Add((ExportScope.Selected, selected == 1 ? Lang.T("The selected {0}", Lang.T(one)) : Lang.T("The {0} selected {1}", selected.ToString("N0"), Lang.T(Noun))));
+            if (main.ShowingDuplicates) options.Add((ExportScope.Listed, Lang.T("The copies listed ({0})", listed.ToString("N0"))));
             if (main.Source.IsDataFile)
             {
                 if (main.IsSearching) options.Add((ExportScope.Listed, $"The search results ({listed:N0})"));
@@ -151,6 +163,7 @@ namespace Kudupst.Views
                 }
                 options.Add((ExportScope.WholeFile, main.Files.Count > 1 ? $"Everything in \"{main.Shown?.Name}\"" : "Everything in the file"));
             }
+            else if (main.ShowingDuplicates) { }
             else if (main.IsSearching) options.Add((ExportScope.Listed, $"The search results ({listed:N0})"));
             else if (listed > 1) options.Add((ExportScope.Listed, $"All {listed:N0} single emails"));
             else if (options.Count == 0) options.Add((ExportScope.Listed, Lang.T("This {0}", Lang.T(one))));
@@ -171,7 +184,7 @@ namespace Kudupst.Views
             where.Children.Add(Ui.Button("Choose…", "IconFolder", "SecondaryButton", (s, e) => ChooseDestination()).Margin(8, 0, 0, 0).At(0, 1));
             _root.Children.Add(where);
 
-            var optionsPanel = Ui.Column(_keepFolders.Margin(0, 10, 0, 0), _combine.Margin(0, 6, 0, 0), _inline.Margin(0, 6, 0, 0));
+            var optionsPanel = Ui.Column(_keepFolders.Margin(0, 10, 0, 0), _combine.Margin(0, 6, 0, 0), _inline.Margin(0, 6, 0, 0), _leaveOutCopies.Margin(0, 6, 0, 0));
             _root.Children.Add(optionsPanel);
             _error.Visibility = Visibility.Collapsed;
             _root.Children.Add(_error.Margin(0, 10, 0, 0));
@@ -213,6 +226,8 @@ namespace Kudupst.Views
             _keepFolders.Visibility = OneFile(_format) || _format == ExportFormat.Pdf && _combine.IsChecked == true ? Visibility.Collapsed : Visibility.Visible;
             _combine.Visibility = _format == ExportFormat.Pdf ? Visibility.Visible : Visibility.Collapsed;
             _inline.Visibility = _format == ExportFormat.Attachments ? Visibility.Visible : Visibility.Collapsed;
+            // Contacts and calendar items are never duplicate emails.
+            _leaveOutCopies.Visibility = _format == ExportFormat.Vcard || _format == ExportFormat.ContactsCsv || _format == ExportFormat.Ics ? Visibility.Collapsed : Visibility.Visible;
             _combine.Click -= CombineClicked;
             _combine.Click += CombineClicked;
             _updateNotes?.Invoke();
@@ -253,7 +268,7 @@ namespace Kudupst.Views
                 case ExportScope.Folder:
                 case ExportScope.FolderAndSubfolders: return _main.CurrentFolder?.Name ?? "Emails";
                 case ExportScope.WholeFile: return Path.GetFileNameWithoutExtension(_main.Source.Path);
-                case ExportScope.Listed: return _main.IsSearching ? "Search results" : "Emails";
+                case ExportScope.Listed: return _main.ShowingDuplicates ? "Duplicate emails" : _main.IsSearching ? "Search results" : "Emails";
                 case ExportScope.AllFiles: return "All open files";
                 default: return _main.SelectedRows.Count == 1 ? _main.SelectedRows[0].Subject : char.ToUpperInvariant(Noun[0]) + Noun.Substring(1);
             }
@@ -301,7 +316,8 @@ namespace Kudupst.Views
                 Destination = destination,
                 KeepFolders = _keepFolders.IsChecked == true && (_scope == ExportScope.FolderAndSubfolders || _scope == ExportScope.WholeFile || _scope == ExportScope.Listed),
                 CombinePdf = _combine.IsChecked == true,
-                IncludeInlinePictures = _inline.IsChecked == true
+                IncludeInlinePictures = _inline.IsChecked == true,
+                LeaveOutDuplicates = _leaveOutCopies.IsChecked == true && _leaveOutCopies.Visibility == Visibility.Visible
             };
             if (_format == ExportFormat.Pst)
             {
@@ -345,16 +361,46 @@ namespace Kudupst.Views
             _root.Children.Add(line);
             _root.Children.Add(cancel.Margin(0, 16, 0, 0));
             var token = _cancel.Token;
+            var leftOut = 0;
+            if (options.LeaveOutDuplicates)
+            {
+                // Copies are left out first, so the bar and the counts are about what's really saved.
+                var all = items;
+                try
+                {
+                    var (kept, gone) = await Task.Run(() => Exporter.LeaveOutDuplicates(all, token, i =>
+                    {
+                        if (i % 50 != 0) return;
+                        Dispatcher.BeginInvoke(new Action(() =>
+                        {
+                            bar.Value = i;
+                            line.Text = Lang.T("Looking for duplicate emails… {0} of {1}", i.ToString("N0"), all.Count.ToString("N0"));
+                        }));
+                    }), token);
+                    items = kept;
+                    leftOut = gone;
+                }
+                catch (OperationCanceledException)
+                {
+                    return new ExportResult { Cancelled = true };
+                }
+                bar.Value = 0;
+                bar.Maximum = Math.Max(1, items.Count);
+                line.Text = string.Empty;
+            }
+            var count = items.Count;
             void Progress(int done, string subject)
             {
                 Dispatcher.BeginInvoke(new Action(() =>
                 {
                     bar.Value = done;
-                    line.Text = subject == null ? string.Empty : $"{done + 1:N0} of {items.Count:N0}: {subject}";
+                    line.Text = subject == null ? string.Empty : $"{done + 1:N0} of {count:N0}: {subject}";
                 }));
             }
-            if (options.Format == ExportFormat.Pdf) return await Pdf(items, options, Progress, token);
-            return await Task.Run(() => Exporter.Run(items, options, Progress, token));
+            var list = items;
+            var result = options.Format == ExportFormat.Pdf ? await Pdf(list, options, Progress, token) : await Task.Run(() => Exporter.Run(list, options, Progress, token));
+            result.LeftOutDuplicates = leftOut;
+            return result;
         }
 
         /// <summary>PDF needs the Edge engine, which lives on this window's thread: the emails are read in the background, printed here.</summary>
@@ -461,6 +507,10 @@ namespace Kudupst.Views
                 default: what = $"{result.Exported:N0} emails saved."; break;
             }
             _root.Children.Add(Ui.Text(what, 13.5, wrap: true).Margin(0, 8, 0, 0));
+            if (result.LeftOutDuplicates > 0)
+                _root.Children.Add(Ui.Subtle(result.LeftOutDuplicates == 1
+                    ? Lang.T("1 duplicate email was left out (one of each is saved).")
+                    : Lang.T("{0} duplicate emails were left out (one of each is saved).", result.LeftOutDuplicates.ToString("N0")), 12.5).Margin(0, 6, 0, 0));
             if (result.Problems.Count > 0)
             {
                 var box = Ui.MonoBox(true);

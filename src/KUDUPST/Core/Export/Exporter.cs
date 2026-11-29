@@ -46,6 +46,9 @@ namespace Kudupst.Core.Export
 
         /// <summary>Attachments: also save pictures that are part of the body (logos and the like).</summary>
         public bool IncludeInlinePictures { get; set; }
+
+        /// <summary>Leave out every copy of an email kept more than once (the first one found is saved).</summary>
+        public bool LeaveOutDuplicates { get; set; }
     }
 
     public sealed class ExportResult
@@ -60,6 +63,8 @@ namespace Kudupst.Core.Export
         public bool Cancelled { get; set; }
         /// <summary>The first file written (to show it).</summary>
         public string FirstFile { get; set; }
+        /// <summary>How many copies of emails were left out (LeaveOutDuplicates).</summary>
+        public int LeftOutDuplicates { get; set; }
     }
 
     /// <summary>Saves items as .eml files, saves their attachments, or lists them in a CSV file. (PDF is done by the app's window, which can print web pages.)</summary>
@@ -350,6 +355,17 @@ namespace Kudupst.Core.Export
         }
 
         /// <summary>True for an error from reading a damaged item (it's noted and the rest go on).</summary>
+        /// <summary>
+        /// What makes an item the same email as another (Duplicates.KeyOf): read cheaply from its PST when it has one,
+        /// else from the email itself. Null for items that are never duplicates.
+        /// </summary>
+        public static string DuplicateKey(ExportItem e) =>
+            e.Store != null && e.Nid != 0 ? e.Store.DuplicateKey(e.Nid) : Duplicates.KeyOf(e.Load());
+
+        /// <summary>The items with every copy of an email left out (the first one of each is kept), and how many went.</summary>
+        public static (List<ExportItem> Kept, int LeftOut) LeaveOutDuplicates(IList<ExportItem> items, CancellationToken cancel, Action<int> progress = null) =>
+            Duplicates.LeaveOut(items, DuplicateKey, cancel, progress);
+
         public static bool IsReadProblem(Exception ex) =>
             ex is Pst.PstException || ex is IOException || ex is UnauthorizedAccessException || ex is InvalidDataException ||
             ex is ArgumentException || ex is IndexOutOfRangeException || ex is NotSupportedException;

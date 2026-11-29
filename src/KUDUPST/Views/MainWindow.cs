@@ -25,7 +25,7 @@ namespace Kudupst.Views
     /// The main window: a start page to open a file, then the open files with their folders (several at once, like
     /// Outlook), the list of emails with search across all of them, and the email itself.
     /// </summary>
-    public sealed class MainWindow : Window
+    public sealed partial class MainWindow : Window
     {
         /// <summary>Where the start page or the file page is.</summary>
         private readonly ContentControl _page = new ContentControl { Focusable = false };
@@ -78,6 +78,8 @@ namespace Kudupst.Views
         private readonly CheckBox _systemFolders = new CheckBox { Content = "Show system folders", FontSize = 12 };
         /// <summary>Looks through the whole file for deleted items.</summary>
         private readonly Button _lookDeeper;
+        /// <summary>"Find duplicate emails", under it.</summary>
+        private readonly Button _findDuplicates;
         /// <summary>A note about deleted items found.</summary>
         private readonly TextBlock _deletedNote = Ui.Subtle(string.Empty, 12);
         /// <summary>The button's words.</summary>
@@ -113,7 +115,8 @@ namespace Kudupst.Views
         private OpenedFile _searchedFile;
 
         /// <summary>The file shown: the folder's, or the single email selected.</summary>
-        private MailSource _source => _file?.Source ?? (_singlesShown ? ((_list.SelectedItem as MailRow)?.File ?? _files.FirstOrDefault(f => !f.IsDataFile))?.Source : null);
+        private MailSource _source => _file?.Source ?? (_singlesShown ? ((_list.SelectedItem as MailRow)?.File ?? _files.FirstOrDefault(f => !f.IsDataFile))?.Source
+            : _duplicatesShown ? ((_list.SelectedItem as MailRow)?.File ?? _files.FirstOrDefault())?.Source : null);
         /// <summary>The folder shown.</summary>
         private PstFolder _currentFolder;
         /// <summary>Its items.</summary>
@@ -215,12 +218,15 @@ namespace Kudupst.Views
             _lookDeeper.ToolTip = "Reads the whole file for what's left of deleted items. Takes longer on big files; some may be only partly there.";
             _lookDeeper.HorizontalAlignment = HorizontalAlignment.Left;
             _deletedNote.Visibility = Visibility.Collapsed;
+            _findDuplicates = Ui.Link(FindDuplicatesText, async (s, e) => await FindDuplicates());
+            _findDuplicates.ToolTip = "Looks through every open file for emails kept more than once. Nothing is changed in the files.";
+            _findDuplicates.HorizontalAlignment = HorizontalAlignment.Left;
             var closeThis = Ui.Link("Close this file", (s, e) => CloseShown());
             closeThis.ToolTip = "Close the file shown (the others stay open)";
             _closeAll = Ui.Link("Close all", (s, e) => CloseAll());
             _closeAll.ToolTip = "Close every open file";
             _closeLinks = Ui.Row(closeThis, _closeAll.Margin(14, 0, 0, 0));
-            treePanel.Children.Add(Ui.Column(_systemFolders, _lookDeeper.Margin(0, 6, 0, 0), _deletedNote.Margin(0, 4, 8, 0), _closeLinks.Margin(0, 8, 0, 0)).Margin(14, 6, 0, 10).At(2));
+            treePanel.Children.Add(Ui.Column(_systemFolders, _lookDeeper.Margin(0, 6, 0, 0), _deletedNote.Margin(0, 4, 8, 0), _findDuplicates.Margin(0, 6, 0, 0), _closeLinks.Margin(0, 8, 0, 0)).Margin(14, 6, 0, 10).At(2));
             treePanel.Res(BackgroundProperty, "SurfaceAltBg");
 
             // The search box with its options.
@@ -560,6 +566,8 @@ namespace Kudupst.Views
             }
             var file = new OpenedFile(source);
             _files.Add(file);
+            var duplicatesShown = _duplicatesShown;
+            ForgetDuplicates();
             NameFiles();
             Settings.AddRecent(path);
             Settings.LastFolder = Path.GetDirectoryName(path);
@@ -576,7 +584,7 @@ namespace Kudupst.Views
             {
                 UpdateSinglesRow();
             }
-            if (show || _file == null && !_singlesShown) GoTo(file);
+            if (show || duplicatesShown || _file == null && !_singlesShown) GoTo(file);
             UpdateTitle();
             return true;
         }
@@ -678,8 +686,10 @@ namespace Kudupst.Views
             if (file == null || !_files.Contains(file)) return;
             var wasShown = _file == file || (_singlesShown && !file.IsDataFile);
             var listed = _mailRows.Any(r => r.File == file);
+            var duplicatesShown = _duplicatesShown;
             if (_view.Item != null && (_list.SelectedItem as MailRow)?.File == file) _view.Clear();
             _files.Remove(file);
+            ForgetDuplicates();
             file.Dispose();
             if (file.IsDataFile) RemoveFileRows(file);
             else UpdateSinglesRow();
@@ -692,7 +702,14 @@ namespace Kudupst.Views
                 ShowStart();
                 return;
             }
-            if (wasShown && (file.IsDataFile || !_files.Any(f => !f.IsDataFile)))
+            if (duplicatesShown)
+            {
+                _duplicatesShown = false;
+                _file = null;
+                _singlesShown = false;
+                GoTo(_files[0]);
+            }
+            else if (wasShown && (file.IsDataFile || !_files.Any(f => !f.IsDataFile)))
             {
                 _file = null;
                 _singlesShown = false;
@@ -709,6 +726,7 @@ namespace Kudupst.Views
         /// <summary>Closes every open file and goes back to the start page.</summary>
         public void CloseAll()
         {
+            ForgetDuplicates();
             foreach (var f in _files.ToList()) f.Dispose();
             _files.Clear();
             ResetLists();
@@ -733,6 +751,8 @@ namespace Kudupst.Views
             _singlesShown = false;
             _currentFolder = null;
             _searching = false;
+            _duplicatesShown = false;
+            _duplicates = null;
             _folderRows.Replace(new FolderRow[0]);
             _mailRows.Replace(new MailRow[0]);
             _folderItems = new List<MailRow>();
@@ -997,7 +1017,7 @@ namespace Kudupst.Views
         /// <summary>Adds a newly opened data file's rows, after the other files and before the single emails.</summary>
         private void InsertFileRows(OpenedFile file)
         {
-            var at = _folderRows.ToList().FindIndex(r => r.IsSingles);
+            var at = _folderRows.ToList().FindIndex(r => r.IsSingles || r.IsDuplicates);
             if (at < 0) at = _folderRows.Count;
             foreach (var r in FileRows(file)) _folderRows.Insert(at++, r);
         }
@@ -1022,7 +1042,9 @@ namespace Kudupst.Views
             if (row == null)
             {
                 row = new FolderRow { Type = FolderRowKind.Singles, Folder = new PstFolder { Name = "Single emails" }, Depth = 0 };
-                _folderRows.Add(row);
+                var at = _folderRows.ToList().FindIndex(r => r.IsDuplicates);
+                if (at < 0) _folderRows.Add(row);
+                else _folderRows.Insert(at, row);
             }
             row.Count = count;
             row.Refresh();
@@ -1037,12 +1059,13 @@ namespace Kudupst.Views
             foreach (var f in _files.Where(f => f.IsDataFile)) rows.AddRange(FileRows(f));
             var count = _files.Count(f => !f.IsDataFile);
             if (count > 0) rows.Add(new FolderRow { Type = FolderRowKind.Singles, Folder = new PstFolder { Name = "Single emails" }, Depth = 0, Count = count });
+            if (DuplicateCopies > 0) rows.Add(new FolderRow { Type = FolderRowKind.Duplicates, Folder = new PstFolder { Name = "Duplicate emails" }, Depth = 0, Count = DuplicateCopies });
             _selectingQuietly = true;
             try
             {
                 _folderRows.Replace(rows);
                 if (selected != null)
-                    _folders.SelectedItem = rows.FirstOrDefault(r => r.File == selected.File && r.Type == selected.Type && (r.IsFile || r.IsSingles || r.Folder.Nid == selected.Folder.Nid));
+                    _folders.SelectedItem = rows.FirstOrDefault(r => r.File == selected.File && r.Type == selected.Type && (r.IsFile || r.IsSingles || r.IsDuplicates || r.Folder.Nid == selected.Folder.Nid));
             }
             finally
             {
@@ -1091,6 +1114,13 @@ namespace Kudupst.Views
         /// <summary>Shows what a row of the folder list holds.</summary>
         private void ShowRow(FolderRow row)
         {
+            if (row.IsDuplicates)
+            {
+                _singlesShown = false;
+                ShowDuplicates();
+                return;
+            }
+            _duplicatesShown = false;
             if (row.IsSingles)
             {
                 _file = null;
@@ -1127,6 +1157,7 @@ namespace Kudupst.Views
             }).ToList();
             _folderItems = rows;
             _searching = false;
+            _duplicatesShown = false;
             SetKind(ListKind.Mail);
             _mailRows.Replace(Sorted(rows));
             _listTitle.Text = "Single emails";
@@ -1182,6 +1213,7 @@ namespace Kudupst.Views
             if (generation != _loadGeneration || _file != file || file.Closed) return;
             _folderItems = rows;
             _searching = false;
+            _duplicatesShown = false;
             SetKind(KindOf(folder, rows));
             _mailRows.Replace(Sorted(rows));
             _status.Text = folder.IsSearchFolder
@@ -1307,6 +1339,7 @@ namespace Kudupst.Views
             }
             if (generation != _loadGeneration) return;
             _searching = true;
+            _duplicatesShown = false;
             _folderItems = rows;
             SetKind(ListKind.Mail);
             _mailRows.Replace(Sorted(rows));

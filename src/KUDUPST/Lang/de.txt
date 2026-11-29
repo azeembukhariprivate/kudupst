@@ -581,3 +581,23 @@ Was in {0}	War in {0}
 {0} items	{0} Elemente
 {0} deleted item	{0} gelöschtes Element
 {0} deleted items	{0} gelöschte Elemente
+Leave out duplicate emails (keep one of each)	Doppelte E-Mails weglassen (von jeder eine behalten)
+Every email kept more than once is saved only once: the first one found. The files you opened aren't changed.	Jede mehrfach vorhandene E-Mail wird nur einmal gespeichert: die zuerst gefundene. Die geöffneten Dateien werden nicht verändert.
+The copies listed ({0})	Die aufgelisteten Kopien ({0})
+Duplicate emails	Doppelte E-Mails
+Looking for duplicate emails… {0} of {1}	Doppelte E-Mails werden gesucht… {0} von {1}
+1 duplicate email was left out (one of each is saved).	1 doppelte E-Mail wurde weggelassen (von jeder ist eine gespeichert).
+{0} duplicate emails were left out (one of each is saved).	{0} doppelte E-Mails wurden weggelassen (von jeder ist eine gespeichert).
+Find duplicate emails	Doppelte E-Mails finden
+Stop looking for duplicates	Suche nach Doppelten stoppen
+Looking for duplicate emails…	Doppelte E-Mails werden gesucht…
+Stopped looking for duplicate emails.	Die Suche nach doppelten E-Mails wurde gestoppt.
+The duplicate emails couldn't be looked for: {0}	Nach doppelten E-Mails konnte nicht gesucht werden: {0}
+{0} · a copy of the one in {1}	{0} · eine Kopie der in {1}
+No duplicate emails in the {0} open files.	In den {0} geöffneten Dateien gibt es keine doppelten E-Mails.
+No duplicate emails in this file.	In dieser Datei gibt es keine doppelten E-Mails.
+1 copy of 1 email ({0}). The files aren't changed; copies can be left out when exporting.	1 Kopie von 1 E-Mail ({0}). Die Dateien werden nicht verändert; Kopien lassen sich beim Exportieren weglassen.
+{0} copies of 1 email ({1}). The files aren't changed; copies can be left out when exporting.	{0} Kopien von 1 E-Mail ({1}). Die Dateien werden nicht verändert; Kopien lassen sich beim Exportieren weglassen.
+{0} copies of {1} emails ({2}). The files aren't changed; copies can be left out when exporting.	{0} Kopien von {1} E-Mails ({2}). Die Dateien werden nicht verändert; Kopien lassen sich beim Exportieren weglassen.
+Copies of emails kept more than once in the open files	Kopien von E-Mails, die in den geöffneten Dateien mehrfach vorhanden sind
+Looks through every open file for emails kept more than once. Nothing is changed in the files.	Durchsucht jede geöffnete Datei nach mehrfach vorhandenen E-Mails. In den Dateien wird nichts verändert.

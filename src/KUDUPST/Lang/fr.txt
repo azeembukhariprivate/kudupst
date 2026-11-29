@@ -581,3 +581,23 @@ Was in {0}	Était dans {0}
 {0} items	{0} éléments
 {0} deleted item	{0} élément supprimé
 {0} deleted items	{0} éléments supprimés
+Leave out duplicate emails (keep one of each)	Laisser de côté les courriels en double (en garder un de chaque)
+Every email kept more than once is saved only once: the first one found. The files you opened aren't changed.	Chaque courriel conservé plusieurs fois n'est enregistré qu'une fois : le premier trouvé. Les fichiers que vous avez ouverts ne sont pas modifiés.
+The copies listed ({0})	Les copies affichées ({0})
+Duplicate emails	Courriels en double
+Looking for duplicate emails… {0} of {1}	Recherche des courriels en double… {0} sur {1}
+1 duplicate email was left out (one of each is saved).	1 courriel en double a été laissé de côté (un de chaque est enregistré).
+{0} duplicate emails were left out (one of each is saved).	{0} courriels en double ont été laissés de côté (un de chaque est enregistré).
+Find duplicate emails	Trouver les courriels en double
+Stop looking for duplicates	Arrêter de chercher les doublons
+Looking for duplicate emails…	Recherche des courriels en double…
+Stopped looking for duplicate emails.	Recherche des courriels en double arrêtée.
+The duplicate emails couldn't be looked for: {0}	Les courriels en double n'ont pas pu être recherchés : {0}
+{0} · a copy of the one in {1}	{0} · une copie de celui de {1}
+No duplicate emails in the {0} open files.	Aucun courriel en double dans les {0} fichiers ouverts.
+No duplicate emails in this file.	Aucun courriel en double dans ce fichier.
+1 copy of 1 email ({0}). The files aren't changed; copies can be left out when exporting.	1 copie d'1 courriel ({0}). Les fichiers ne sont pas modifiés ; les copies peuvent être laissées de côté à l'exportation.
+{0} copies of 1 email ({1}). The files aren't changed; copies can be left out when exporting.	{0} copies d'1 courriel ({1}). Les fichiers ne sont pas modifiés ; les copies peuvent être laissées de côté à l'exportation.
+{0} copies of {1} emails ({2}). The files aren't changed; copies can be left out when exporting.	{0} copies de {1} courriels ({2}). Les fichiers ne sont pas modifiés ; les copies peuvent être laissées de côté à l'exportation.
+Copies of emails kept more than once in the open files	Copies de courriels conservés plusieurs fois dans les fichiers ouverts
+Looks through every open file for emails kept more than once. Nothing is changed in the files.	Parcourt chaque fichier ouvert à la recherche de courriels conservés plusieurs fois. Rien n'est modifié dans les fichiers.

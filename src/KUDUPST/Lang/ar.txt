@@ -581,3 +581,23 @@ Was in {0}	كان في {0}
 {0} items	{0} عناصر
 {0} deleted item	{0} عنصر محذوف
 {0} deleted items	{0} عناصر محذوفة
+Leave out duplicate emails (keep one of each)	استبعاد الرسائل المكررة (الاحتفاظ بواحدة من كل منها)
+Every email kept more than once is saved only once: the first one found. The files you opened aren't changed.	كل رسالة محفوظة أكثر من مرة تُحفظ مرة واحدة فقط: أول واحدة وُجدت. الملفات التي فتحتها لا تتغير.
+The copies listed ({0})	النسخ المعروضة ({0})
+Duplicate emails	الرسائل المكررة
+Looking for duplicate emails… {0} of {1}	جارٍ البحث عن الرسائل المكررة… {0} من {1}
+1 duplicate email was left out (one of each is saved).	استُبعدت رسالة مكررة واحدة (تُحفظ واحدة من كل منها).
+{0} duplicate emails were left out (one of each is saved).	استُبعدت {0} رسائل مكررة (تُحفظ واحدة من كل منها).
+Find duplicate emails	البحث عن الرسائل المكررة
+Stop looking for duplicates	إيقاف البحث عن المكررات
+Looking for duplicate emails…	جارٍ البحث عن الرسائل المكررة…
+Stopped looking for duplicate emails.	توقف البحث عن الرسائل المكررة.
+The duplicate emails couldn't be looked for: {0}	تعذّر البحث عن الرسائل المكررة: {0}
+{0} · a copy of the one in {1}	{0} · نسخة من الموجودة في {1}
+No duplicate emails in the {0} open files.	لا توجد رسائل مكررة في الملفات المفتوحة الـ {0}.
+No duplicate emails in this file.	لا توجد رسائل مكررة في هذا الملف.
+1 copy of 1 email ({0}). The files aren't changed; copies can be left out when exporting.	نسخة واحدة من رسالة واحدة ({0}). الملفات لا تتغير؛ يمكن استبعاد النسخ عند التصدير.
+{0} copies of 1 email ({1}). The files aren't changed; copies can be left out when exporting.	{0} نسخ من رسالة واحدة ({1}). الملفات لا تتغير؛ يمكن استبعاد النسخ عند التصدير.
+{0} copies of {1} emails ({2}). The files aren't changed; copies can be left out when exporting.	{0} نسخ من {1} رسائل ({2}). الملفات لا تتغير؛ يمكن استبعاد النسخ عند التصدير.
+Copies of emails kept more than once in the open files	نسخ من رسائل محفوظة أكثر من مرة في الملفات المفتوحة
+Looks through every open file for emails kept more than once. Nothing is changed in the files.	يبحث في كل ملف مفتوح عن رسائل محفوظة أكثر من مرة. لا يتغير شيء في الملفات.

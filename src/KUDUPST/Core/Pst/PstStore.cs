@@ -554,6 +554,20 @@ namespace Kudupst.Core.Pst
             return item;
         }
 
+        /// <summary>
+        /// What makes an item the same email as another (Duplicates.KeyOf), read cheaply: its message ID and kind come
+        /// from its own properties; the whole email is read only when it has no message ID. Null for items that are
+        /// never duplicates.
+        /// </summary>
+        public string DuplicateKey(uint nid)
+        {
+            if (FoundById(nid) != null) return null; // deleted items found in the file are old copies, not duplicates
+            var pc = new PropertyContext(NodeData.Of(File, File.GetNode(nid))) { Ansi = Ansi };
+            var messageClass = pc.String(PropId.MessageClass) ?? "IPM.Note";
+            if (!Duplicates.CanBeDuplicate(messageClass)) return null;
+            return Duplicates.IdKey(pc.String(PropId.InternetMessageId)) ?? Duplicates.KeyOf(ReadItem(nid));
+        }
+
         /// <summary>A group member that's a contact in this file: the contact's first email address.</summary>
         private MailAddress ContactAddress(uint nid)
         {

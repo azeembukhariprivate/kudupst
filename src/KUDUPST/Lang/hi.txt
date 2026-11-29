@@ -581,3 +581,23 @@ Was in {0}	{0} में था
 {0} items	{0} आइटम
 {0} deleted item	{0} हटाया गया आइटम
 {0} deleted items	{0} हटाए गए आइटम
+Leave out duplicate emails (keep one of each)	डुप्लिकेट ईमेल छोड़ दें (हर एक का एक रखें)
+Every email kept more than once is saved only once: the first one found. The files you opened aren't changed.	एक से ज़्यादा बार रखा गया हर ईमेल सिर्फ़ एक बार सहेजा जाता है: पहला मिला हुआ। आपकी खोली गई फ़ाइलें नहीं बदली जातीं।
+The copies listed ({0})	सूची में दिखी प्रतियाँ ({0})
+Duplicate emails	डुप्लिकेट ईमेल
+Looking for duplicate emails… {0} of {1}	डुप्लिकेट ईमेल ढूँढे जा रहे हैं… {1} में से {0}
+1 duplicate email was left out (one of each is saved).	1 डुप्लिकेट ईमेल छोड़ा गया (हर एक का एक सहेजा गया)।
+{0} duplicate emails were left out (one of each is saved).	{0} डुप्लिकेट ईमेल छोड़े गए (हर एक का एक सहेजा गया)।
+Find duplicate emails	डुप्लिकेट ईमेल ढूँढें
+Stop looking for duplicates	डुप्लिकेट ढूँढना रोकें
+Looking for duplicate emails…	डुप्लिकेट ईमेल ढूँढे जा रहे हैं…
+Stopped looking for duplicate emails.	डुप्लिकेट ईमेल ढूँढना रोक दिया गया।
+The duplicate emails couldn't be looked for: {0}	डुप्लिकेट ईमेल नहीं ढूँढे जा सके: {0}
+{0} · a copy of the one in {1}	{0} · {1} वाले की प्रति
+No duplicate emails in the {0} open files.	खुली {0} फ़ाइलों में कोई डुप्लिकेट ईमेल नहीं।
+No duplicate emails in this file.	इस फ़ाइल में कोई डुप्लिकेट ईमेल नहीं।
+1 copy of 1 email ({0}). The files aren't changed; copies can be left out when exporting.	1 ईमेल की 1 प्रति ({0})। फ़ाइलें नहीं बदली जातीं; निर्यात करते समय प्रतियाँ छोड़ी जा सकती हैं।
+{0} copies of 1 email ({1}). The files aren't changed; copies can be left out when exporting.	1 ईमेल की {0} प्रतियाँ ({1})। फ़ाइलें नहीं बदली जातीं; निर्यात करते समय प्रतियाँ छोड़ी जा सकती हैं।
+{0} copies of {1} emails ({2}). The files aren't changed; copies can be left out when exporting.	{1} ईमेल की {0} प्रतियाँ ({2})। फ़ाइलें नहीं बदली जातीं; निर्यात करते समय प्रतियाँ छोड़ी जा सकती हैं।
+Copies of emails kept more than once in the open files	खुली फ़ाइलों में एक से ज़्यादा बार रखे गए ईमेल की प्रतियाँ
+Looks through every open file for emails kept more than once. Nothing is changed in the files.	एक से ज़्यादा बार रखे गए ईमेल के लिए हर खुली फ़ाइल देखता है। फ़ाइलों में कुछ नहीं बदला जाता।

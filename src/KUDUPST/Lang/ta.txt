@@ -581,3 +581,23 @@ Was in {0}	{0}-இல் இருந்தது
 {0} items	{0} உருப்படிகள்
 {0} deleted item	{0} நீக்கப்பட்ட உருப்படி
 {0} deleted items	{0} நீக்கப்பட்ட உருப்படிகள்
+Leave out duplicate emails (keep one of each)	நகல் மின்னஞ்சல்களை விட்டுவிடு (ஒவ்வொன்றிலும் ஒன்றை வை)
+Every email kept more than once is saved only once: the first one found. The files you opened aren't changed.	ஒன்றுக்கு மேற்பட்ட முறை வைக்கப்பட்ட ஒவ்வொரு மின்னஞ்சலும் ஒருமுறை மட்டுமே சேமிக்கப்படும்: முதலில் கண்டுபிடித்தது. நீங்கள் திறந்த கோப்புகள் மாற்றப்படாது.
+The copies listed ({0})	பட்டியலிலுள்ள நகல்கள் ({0})
+Duplicate emails	நகல் மின்னஞ்சல்கள்
+Looking for duplicate emails… {0} of {1}	நகல் மின்னஞ்சல்கள் தேடப்படுகின்றன… {1}-இல் {0}
+1 duplicate email was left out (one of each is saved).	1 நகல் மின்னஞ்சல் விடப்பட்டது (ஒவ்வொன்றிலும் ஒன்று சேமிக்கப்பட்டது).
+{0} duplicate emails were left out (one of each is saved).	{0} நகல் மின்னஞ்சல்கள் விடப்பட்டன (ஒவ்வொன்றிலும் ஒன்று சேமிக்கப்பட்டது).
+Find duplicate emails	நகல் மின்னஞ்சல்களைக் கண்டுபிடி
+Stop looking for duplicates	நகல்களைத் தேடுவதை நிறுத்து
+Looking for duplicate emails…	நகல் மின்னஞ்சல்கள் தேடப்படுகின்றன…
+Stopped looking for duplicate emails.	நகல் மின்னஞ்சல்களைத் தேடுவது நிறுத்தப்பட்டது.
+The duplicate emails couldn't be looked for: {0}	நகல் மின்னஞ்சல்களைத் தேட முடியவில்லை: {0}
+{0} · a copy of the one in {1}	{0} · {1}-இல் உள்ளதன் நகல்
+No duplicate emails in the {0} open files.	திறந்த {0} கோப்புகளில் நகல் மின்னஞ்சல்கள் இல்லை.
+No duplicate emails in this file.	இந்தக் கோப்பில் நகல் மின்னஞ்சல்கள் இல்லை.
+1 copy of 1 email ({0}). The files aren't changed; copies can be left out when exporting.	1 மின்னஞ்சலின் 1 நகல் ({0}). கோப்புகள் மாற்றப்படாது; ஏற்றுமதி செய்யும்போது நகல்களை விட்டுவிடலாம்.
+{0} copies of 1 email ({1}). The files aren't changed; copies can be left out when exporting.	1 மின்னஞ்சலின் {0} நகல்கள் ({1}). கோப்புகள் மாற்றப்படாது; ஏற்றுமதி செய்யும்போது நகல்களை விட்டுவிடலாம்.
+{0} copies of {1} emails ({2}). The files aren't changed; copies can be left out when exporting.	{1} மின்னஞ்சல்களின் {0} நகல்கள் ({2}). கோப்புகள் மாற்றப்படாது; ஏற்றுமதி செய்யும்போது நகல்களை விட்டுவிடலாம்.
+Copies of emails kept more than once in the open files	திறந்த கோப்புகளில் ஒன்றுக்கு மேற்பட்ட முறை வைக்கப்பட்ட மின்னஞ்சல்களின் நகல்கள்
+Looks through every open file for emails kept more than once. Nothing is changed in the files.	ஒன்றுக்கு மேற்பட்ட முறை வைக்கப்பட்ட மின்னஞ்சல்களுக்காகத் திறந்த ஒவ்வொரு கோப்பையும் பார்க்கும். கோப்புகளில் எதுவும் மாற்றப்படாது.
