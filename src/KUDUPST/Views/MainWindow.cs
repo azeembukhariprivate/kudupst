@@ -116,7 +116,7 @@ namespace Kudupst.Views
 
         /// <summary>The file shown: the folder's, or the single email selected.</summary>
         private MailSource _source => _file?.Source ?? (_singlesShown ? ((_list.SelectedItem as MailRow)?.File ?? _files.FirstOrDefault(f => !f.IsDataFile))?.Source
-            : _duplicatesShown ? ((_list.SelectedItem as MailRow)?.File ?? _files.FirstOrDefault())?.Source : null);
+            : _duplicatesShown || _conversationShown ? ((_list.SelectedItem as MailRow)?.File ?? _files.FirstOrDefault())?.Source : null);
         /// <summary>The folder shown.</summary>
         private PstFolder _currentFolder;
         /// <summary>Its items.</summary>
@@ -286,10 +286,11 @@ namespace Kudupst.Views
             {
                 if (!_settingKind) Resort();
             };
-            var titleRow = Ui.Columns(Ui.Star(), Ui.Auto);
+            var titleRow = Ui.Columns(Ui.Star(), Ui.Auto, Ui.Auto);
             _listTitle.TextTrimming = TextTrimming.CharacterEllipsis;
             titleRow.Children.Add(_listTitle.At(0, 0));
-            titleRow.Children.Add(_sort.At(0, 1));
+            titleRow.Children.Add(ConversationBack().At(0, 1));
+            titleRow.Children.Add(_sort.At(0, 2));
             titleRow.Margin = new Thickness(0, 10, 0, 6);
 
             _list = new ListBox { ItemsSource = _mailRows, ItemTemplate = Templates.Mail, SelectionMode = SelectionMode.Extended }.Styled("TableList");
@@ -568,6 +569,7 @@ namespace Kudupst.Views
             _files.Add(file);
             var duplicatesShown = _duplicatesShown;
             ForgetDuplicates();
+            ForgetConversations();
             NameFiles();
             Settings.AddRecent(path);
             Settings.LastFolder = Path.GetDirectoryName(path);
@@ -686,10 +688,11 @@ namespace Kudupst.Views
             if (file == null || !_files.Contains(file)) return;
             var wasShown = _file == file || (_singlesShown && !file.IsDataFile);
             var listed = _mailRows.Any(r => r.File == file);
-            var duplicatesShown = _duplicatesShown;
+            var duplicatesShown = _duplicatesShown || _conversationShown;
             if (_view.Item != null && (_list.SelectedItem as MailRow)?.File == file) _view.Clear();
             _files.Remove(file);
             ForgetDuplicates();
+            ForgetConversations();
             file.Dispose();
             if (file.IsDataFile) RemoveFileRows(file);
             else UpdateSinglesRow();
@@ -705,6 +708,7 @@ namespace Kudupst.Views
             if (duplicatesShown)
             {
                 _duplicatesShown = false;
+                SetConversationShown(false);
                 _file = null;
                 _singlesShown = false;
                 GoTo(_files[0]);
@@ -727,6 +731,7 @@ namespace Kudupst.Views
         public void CloseAll()
         {
             ForgetDuplicates();
+            ForgetConversations();
             foreach (var f in _files.ToList()) f.Dispose();
             _files.Clear();
             ResetLists();
@@ -752,7 +757,9 @@ namespace Kudupst.Views
             _currentFolder = null;
             _searching = false;
             _duplicatesShown = false;
+            SetConversationShown(false);
             _duplicates = null;
+            _conversations = null;
             _folderRows.Replace(new FolderRow[0]);
             _mailRows.Replace(new MailRow[0]);
             _folderItems = new List<MailRow>();
@@ -1121,6 +1128,7 @@ namespace Kudupst.Views
                 return;
             }
             _duplicatesShown = false;
+            SetConversationShown(false);
             if (row.IsSingles)
             {
                 _file = null;
@@ -1158,6 +1166,7 @@ namespace Kudupst.Views
             _folderItems = rows;
             _searching = false;
             _duplicatesShown = false;
+            SetConversationShown(false);
             SetKind(ListKind.Mail);
             _mailRows.Replace(Sorted(rows));
             _listTitle.Text = "Single emails";
@@ -1214,6 +1223,7 @@ namespace Kudupst.Views
             _folderItems = rows;
             _searching = false;
             _duplicatesShown = false;
+            SetConversationShown(false);
             SetKind(KindOf(folder, rows));
             _mailRows.Replace(Sorted(rows));
             _status.Text = folder.IsSearchFolder
@@ -1340,6 +1350,7 @@ namespace Kudupst.Views
             if (generation != _loadGeneration) return;
             _searching = true;
             _duplicatesShown = false;
+            SetConversationShown(false);
             _folderItems = rows;
             SetKind(ListKind.Mail);
             _mailRows.Replace(Sorted(rows));
@@ -1513,6 +1524,13 @@ namespace Kudupst.Views
             var open = new MenuItem { Header = "Open in its own window", IsEnabled = count == 1 };
             open.Click += (s, e) => OpenInWindow();
             menu.Items.Add(open);
+            var row = count == 1 ? _list.SelectedItem as MailRow : null;
+            if (CanShowConversation(row) && !_conversationShown)
+            {
+                var conversation = new MenuItem { Header = FindingConversations ? "Stop putting the emails into conversations" : "Show the whole conversation" };
+                conversation.Click += async (s, e) => await ShowConversation(row);
+                menu.Items.Add(conversation);
+            }
             var export = new MenuItem { Header = count > 1 ? $"Export the {count:N0} selected…" : "Export…", IsEnabled = count > 0 };
             export.Click += (s, e) => ExportWindow.Show(this, ExportScope.Selected);
             menu.Items.Add(export);

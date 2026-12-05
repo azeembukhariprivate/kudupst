@@ -100,6 +100,7 @@ namespace Kudupst.Core.Mail
             if (!Has("Message-ID") && item.MessageId.Length > 0) Header(sb, "Message-ID", Ascii(item.MessageId));
             if (!Has("In-Reply-To") && item.InReplyTo.Length > 0) Header(sb, "In-Reply-To", Ascii(item.InReplyTo));
             if (!Has("References") && item.References.Length > 0) Header(sb, "References", Ascii(item.References));
+            if (!Has("Thread-Index") && item.ConversationIndex != null && item.ConversationIndex.Length > 0) Header(sb, "Thread-Index", Convert.ToBase64String(item.ConversationIndex));
             if (!Has("Importance") && item.Importance != 1) Header(sb, "Importance", item.Importance > 1 ? "high" : "low");
             Header(sb, "MIME-Version", "1.0");
         }

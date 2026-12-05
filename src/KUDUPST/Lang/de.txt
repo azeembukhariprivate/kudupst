@@ -601,3 +601,17 @@ No duplicate emails in this file.	In dieser Datei gibt es keine doppelten E-Mail
 {0} copies of {1} emails ({2}). The files aren't changed; copies can be left out when exporting.	{0} Kopien von {1} E-Mails ({2}). Die Dateien werden nicht verändert; Kopien lassen sich beim Exportieren weglassen.
 Copies of emails kept more than once in the open files	Kopien von E-Mails, die in den geöffneten Dateien mehrfach vorhanden sind
 Looks through every open file for emails kept more than once. Nothing is changed in the files.	Durchsucht jede geöffnete Datei nach mehrfach vorhandenen E-Mails. In den Dateien wird nichts verändert.
+Back	Zurück
+Go back to the list shown before	Zur vorher gezeigten Liste zurückgehen
+This email isn't part of a longer conversation in the open files.	Diese E-Mail gehört in den geöffneten Dateien zu keiner längeren Unterhaltung.
+Conversation: {0}	Unterhaltung: {0}
+Conversation	Unterhaltung
+{0} emails in this conversation.	{0} E-Mails in dieser Unterhaltung.
+{0} emails in this conversation, on {1}.	{0} E-Mails in dieser Unterhaltung, am {1}.
+{0} emails in this conversation, from {1} to {2}.	{0} E-Mails in dieser Unterhaltung, vom {1} bis {2}.
+Putting the emails into conversations…	E-Mails werden zu Unterhaltungen zusammengestellt…
+Putting the emails into conversations… {0} of {1}	E-Mails werden zu Unterhaltungen zusammengestellt… {0} von {1}
+Stopped putting the emails into conversations.	Zusammenstellen der Unterhaltungen angehalten.
+The conversations couldn't be put together: {0}	Die Unterhaltungen konnten nicht zusammengestellt werden: {0}
+Stop putting the emails into conversations	Zusammenstellen der Unterhaltungen anhalten
+Show the whole conversation	Ganze Unterhaltung zeigen

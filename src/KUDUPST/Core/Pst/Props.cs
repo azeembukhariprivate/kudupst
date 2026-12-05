@@ -67,6 +67,7 @@ namespace Kudupst.Core.Pst
         public const ushort SentRepresentingAddrType = 0x0064;
         public const ushort SentRepresentingEmail = 0x0065;
         public const ushort ConversationTopic = 0x0070;
+        public const ushort ConversationIndex = 0x0071;
         public const ushort TransportHeaders = 0x007D;
         public const ushort RecipientType = 0x0C15;
         public const ushort SenderName = 0x0C1A;

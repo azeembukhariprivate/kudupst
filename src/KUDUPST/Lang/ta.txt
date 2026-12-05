@@ -601,3 +601,17 @@ No duplicate emails in this file.	இந்தக் கோப்பில் �
 {0} copies of {1} emails ({2}). The files aren't changed; copies can be left out when exporting.	{1} மின்னஞ்சல்களின் {0} நகல்கள் ({2}). கோப்புகள் மாற்றப்படாது; ஏற்றுமதி செய்யும்போது நகல்களை விட்டுவிடலாம்.
 Copies of emails kept more than once in the open files	திறந்த கோப்புகளில் ஒன்றுக்கு மேற்பட்ட முறை வைக்கப்பட்ட மின்னஞ்சல்களின் நகல்கள்
 Looks through every open file for emails kept more than once. Nothing is changed in the files.	ஒன்றுக்கு மேற்பட்ட முறை வைக்கப்பட்ட மின்னஞ்சல்களுக்காகத் திறந்த ஒவ்வொரு கோப்பையும் பார்க்கும். கோப்புகளில் எதுவும் மாற்றப்படாது.
+Back	பின்செல்
+Go back to the list shown before	முன்பு காட்டிய பட்டியலுக்குத் திரும்பு
+This email isn't part of a longer conversation in the open files.	இந்த மின்னஞ்சல் திறந்த கோப்புகளில் உள்ள நீண்ட உரையாடலின் பகுதி அல்ல.
+Conversation: {0}	உரையாடல்: {0}
+Conversation	உரையாடல்
+{0} emails in this conversation.	இந்த உரையாடலில் {0} மின்னஞ்சல்கள்.
+{0} emails in this conversation, on {1}.	இந்த உரையாடலில் {0} மின்னஞ்சல்கள், {1} அன்று.
+{0} emails in this conversation, from {1} to {2}.	இந்த உரையாடலில் {0} மின்னஞ்சல்கள், {1} முதல் {2} வரை.
+Putting the emails into conversations…	மின்னஞ்சல்களை உரையாடல்களாகச் சேர்க்கிறது…
+Putting the emails into conversations… {0} of {1}	மின்னஞ்சல்களை உரையாடல்களாகச் சேர்க்கிறது… {1}-இல் {0}
+Stopped putting the emails into conversations.	மின்னஞ்சல்களை உரையாடல்களாகச் சேர்ப்பது நிறுத்தப்பட்டது.
+The conversations couldn't be put together: {0}	உரையாடல்களைச் சேர்க்க முடியவில்லை: {0}
+Stop putting the emails into conversations	மின்னஞ்சல்களை உரையாடல்களாகச் சேர்ப்பதை நிறுத்து
+Show the whole conversation	முழு உரையாடலையும் காட்டு

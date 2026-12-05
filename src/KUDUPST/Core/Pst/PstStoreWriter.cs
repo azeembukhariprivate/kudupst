@@ -626,6 +626,7 @@ namespace Kudupst.Core.Pst
             if (!string.IsNullOrEmpty(item.MessageId)) p.Add(PropOut.Text(PropId.InternetMessageId, item.MessageId));
             if (!string.IsNullOrEmpty(item.InReplyTo)) p.Add(PropOut.Text(PropId.InReplyTo, item.InReplyTo));
             if (!string.IsNullOrEmpty(item.References)) p.Add(PropOut.Text(PropId.References, item.References));
+            if (item.ConversationIndex != null && item.ConversationIndex.Length > 0) p.Add(PropOut.Bytes(PropId.ConversationIndex, item.ConversationIndex));
             if (!string.IsNullOrEmpty(item.Headers)) p.Add(PropOut.Text(PropId.TransportHeaders, item.Headers));
             if (item.Categories != null && item.Categories.Length > 0)
             {

@@ -601,3 +601,17 @@ No duplicate emails in this file.	No hay correos duplicados en este archivo.
 {0} copies of {1} emails ({2}). The files aren't changed; copies can be left out when exporting.	{0} copias de {1} correos ({2}). Los archivos no se modifican; las copias se pueden omitir al exportar.
 Copies of emails kept more than once in the open files	Copias de correos guardados más de una vez en los archivos abiertos
 Looks through every open file for emails kept more than once. Nothing is changed in the files.	Revisa cada archivo abierto en busca de correos guardados más de una vez. No se modifica nada en los archivos.
+Back	Volver
+Go back to the list shown before	Volver a la lista que se mostraba antes
+This email isn't part of a longer conversation in the open files.	Este correo no forma parte de una conversación más larga en los archivos abiertos.
+Conversation: {0}	Conversación: {0}
+Conversation	Conversación
+{0} emails in this conversation.	{0} correos en esta conversación.
+{0} emails in this conversation, on {1}.	{0} correos en esta conversación, el {1}.
+{0} emails in this conversation, from {1} to {2}.	{0} correos en esta conversación, del {1} al {2}.
+Putting the emails into conversations…	Agrupando los correos en conversaciones…
+Putting the emails into conversations… {0} of {1}	Agrupando los correos en conversaciones… {0} de {1}
+Stopped putting the emails into conversations.	Se dejó de agrupar los correos en conversaciones.
+The conversations couldn't be put together: {0}	No se pudieron reunir las conversaciones: {0}
+Stop putting the emails into conversations	Dejar de agrupar los correos en conversaciones
+Show the whole conversation	Mostrar toda la conversación

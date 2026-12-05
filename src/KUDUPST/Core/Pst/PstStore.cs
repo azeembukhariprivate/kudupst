@@ -568,6 +568,19 @@ namespace Kudupst.Core.Pst
             return Duplicates.IdKey(pc.String(PropId.InternetMessageId)) ?? Duplicates.KeyOf(ReadItem(nid));
         }
 
+        /// <summary>
+        /// What tells which conversation an email belongs to (message IDs, Outlook's conversation mark, subject and
+        /// people), read from its own properties only: its text and attachments aren't read. Null for items that are
+        /// never in a conversation (contacts, calendar items...) and for deleted items found in the file.
+        /// </summary>
+        public MailItem ConversationClues(uint nid)
+        {
+            if (FoundById(nid) != null) return null;
+            var pc = new PropertyContext(NodeData.Of(File, File.GetNode(nid))) { Ansi = Ansi };
+            var item = Fields(pc);
+            return Conversations.CanBeInOne(item.MessageClass) ? item : null;
+        }
+
         /// <summary>A group member that's a contact in this file: the contact's first email address.</summary>
         private MailAddress ContactAddress(uint nid)
         {
@@ -639,6 +652,7 @@ namespace Kudupst.Core.Pst
                 MessageId = p.String(PropId.InternetMessageId) ?? string.Empty,
                 InReplyTo = p.String(PropId.InReplyTo) ?? string.Empty,
                 References = p.String(PropId.References) ?? string.Empty,
+                ConversationIndex = p.Get(PropId.ConversationIndex) as byte[],
                 Headers = headers
             };
         }

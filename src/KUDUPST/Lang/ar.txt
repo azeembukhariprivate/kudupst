@@ -601,3 +601,17 @@ No duplicate emails in this file.	لا توجد رسائل مكررة في هذ�
 {0} copies of {1} emails ({2}). The files aren't changed; copies can be left out when exporting.	{0} نسخ من {1} رسائل ({2}). الملفات لا تتغير؛ يمكن استبعاد النسخ عند التصدير.
 Copies of emails kept more than once in the open files	نسخ من رسائل محفوظة أكثر من مرة في الملفات المفتوحة
 Looks through every open file for emails kept more than once. Nothing is changed in the files.	يبحث في كل ملف مفتوح عن رسائل محفوظة أكثر من مرة. لا يتغير شيء في الملفات.
+Back	رجوع
+Go back to the list shown before	العودة إلى القائمة المعروضة من قبل
+This email isn't part of a longer conversation in the open files.	هذه الرسالة ليست جزءًا من محادثة أطول في الملفات المفتوحة.
+Conversation: {0}	المحادثة: {0}
+Conversation	المحادثة
+{0} emails in this conversation.	{0} رسائل في هذه المحادثة.
+{0} emails in this conversation, on {1}.	{0} رسائل في هذه المحادثة، في {1}.
+{0} emails in this conversation, from {1} to {2}.	{0} رسائل في هذه المحادثة، من {1} إلى {2}.
+Putting the emails into conversations…	جارٍ جمع الرسائل في محادثات…
+Putting the emails into conversations… {0} of {1}	جارٍ جمع الرسائل في محادثات… {0} من {1}
+Stopped putting the emails into conversations.	توقف جمع الرسائل في محادثات.
+The conversations couldn't be put together: {0}	تعذّر جمع المحادثات: {0}
+Stop putting the emails into conversations	إيقاف جمع الرسائل في محادثات
+Show the whole conversation	عرض المحادثة كاملة

@@ -209,6 +209,7 @@ namespace Kudupst.Views
             _folderItems = rows;
             _searching = false;
             _duplicatesShown = true;
+            SetConversationShown(false);
             SetKind(ListKind.Mail);
             _mailRows.Replace(Sorted(rows));
             _listTitle.Text = Lang.T("Duplicate emails");

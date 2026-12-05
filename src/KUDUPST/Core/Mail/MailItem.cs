@@ -154,6 +154,8 @@ namespace Kudupst.Core.Mail
         public string InReplyTo { get; set; } = string.Empty;
         /// <summary>The Message-IDs before it in the conversation.</summary>
         public string References { get; set; } = string.Empty;
+        /// <summary>Outlook's conversation mark (its first 22 bytes are the same for every email of a conversation), or null.</summary>
+        public byte[] ConversationIndex { get; set; }
 
         /// <summary>The internet headers it arrived with, if they were kept.</summary>
         public string Headers { get; set; } = string.Empty;

@@ -527,6 +527,14 @@ namespace Kudupst.Core.Mail
     /// <summary>Turns a parsed .eml file into a <see cref="MailItem"/>.</summary>
     public static class EmlReader
     {
+        /// <summary>Outlook's conversation mark from a Thread-Index header (base64), or null.</summary>
+        private static byte[] ThreadIndex(string value)
+        {
+            if (string.IsNullOrWhiteSpace(value)) return null;
+            try { return Convert.FromBase64String(value.Trim()); }
+            catch (FormatException) { return null; }
+        }
+
         /// <summary>Reads an .eml file.</summary>
         public static MailItem Read(string path) => Read(File.ReadAllBytes(path));
 
@@ -552,6 +560,7 @@ namespace Kudupst.Core.Mail
                 MessageId = (h.Get("Message-ID") ?? string.Empty).Trim(),
                 InReplyTo = (h.Get("In-Reply-To") ?? string.Empty).Trim(),
                 References = (h.Get("References") ?? string.Empty).Trim(),
+                ConversationIndex = ThreadIndex(h.Get("Thread-Index")),
                 Headers = headerText,
                 Importance = ImportanceOf(h)
             };

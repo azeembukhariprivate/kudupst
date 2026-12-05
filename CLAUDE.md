@@ -98,6 +98,15 @@ The build fails when a copy differs from kudu-common. App-specific details go in
   under the folder list looks through every open file in the background, the copies are listed under a made-up
   "Duplicate emails" row at the end (`FolderRowKind.Duplicates`), forgotten when a file is opened or closed. The export
   window's "Leave out duplicate emails" (ticked once copies were found) leaves them out in `ExportWindow.Run`.
+- Whole conversations (1.8): `Core/Conversations.cs` (`Group`: union-find over the same message ID, answers by
+  In-Reply-To/References, Outlook's conversation mark (`Thread`: PR_CONVERSATION_INDEX 0x0071 bytes 6-21, the .eml
+  Thread-Index header) and a reply or forward (`IsReplyOrForward`) with the same `Topic` and someone in common (`People`:
+  sender, names in To/Cc), joined to the latest such email sent before it, so newsletters stay apart; only groups of 2+),
+  `PstStore.ConversationClues` (the item's own properties, no text or recipient table; null for found deleted items).
+  The mark is kept when saving as PST and .eml. `Views/MainWindow.Conversations.cs`: "Show the whole conversation" in the
+  list's right-click menu; the first time, every open file is looked through in the background (asked again, it stops),
+  the map is forgotten when a file is opened or closed (`ForgetConversations`); the list shows it oldest first with
+  "Back" (`LeaveConversation`: the search again, else the folder row selected).
 - Other languages (1.5): the shared `Lang`/`LangUi` (kudu-common) put each window into the chosen language as it's shown.
   The list rows (`Views/Rows.cs`) and the email header (`MailHtml`: labels, reminder times, contact and meeting rows)
   call `Lang.T` in code; export and search summaries are whole sentences. What goes into exported files for other programs

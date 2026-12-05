@@ -655,6 +655,69 @@ namespace Kudupst.Views
                 Expect(main.DuplicateCopies == 0 && !main.FolderRows.Any(r => r.IsDuplicates), "forgotten when a file is closed");
                 main.CloseAll();
             });
+            await Step("Whole conversations", async () =>
+            {
+                main.CloseAll();
+                // A conversation in two PST files and a single .eml: the first email sent, a reply received, and the answer
+                // to it saved as an .eml; plus an email on its own.
+                MailItem M(string subject, string id, string replyTo, int day, string from, string to, string body)
+                {
+                    var m = new MailItem
+                    {
+                        Subject = subject, From = new MailAddress(from.Split('@')[0], from), MessageId = id, InReplyTo = replyTo, References = replyTo,
+                        Sent = new DateTime(2024, 6, day, 9, 30, 0, DateTimeKind.Utc), DisplayTo = to, LoadBody = () => new MailBody { Text = body }
+                    };
+                    m.Recipients.Add(new Recipient { Address = new MailAddress(to, to.ToLowerInvariant() + "@example.com") });
+                    return m;
+                }
+                var start = M("Picnic on Sunday", "<picnic-1@mail.example.com>", string.Empty, 3, "ann@example.com", "Bob", "Shall we have a picnic on Sunday?");
+                var reply = M("RE: Picnic on Sunday", "<picnic-2@mail.example.com>", "<picnic-1@mail.example.com>", 4, "bob@example.com", "Ann", "Yes! I'll bring the mangoes.");
+                var answer = M("RE: RE: Picnic on Sunday", "<picnic-3@mail.example.com>", "<picnic-2@mail.example.com>", 5, "ann@example.com", "Bob", "Lovely, see you at the park.");
+                var alone = M("Library books", "<books@mail.example.com>", string.Empty, 2, "ann@example.com", "Carl", "They're due on Friday.");
+                ExportItem I(MailItem m, string folder) => new ExportItem { Load = () => m, FolderPath = folder, Subject = m.Subject, Date = m.Date };
+                var sent = Path.Combine(_temp, "talk-sent.pst");
+                var inbox = Path.Combine(_temp, "talk-inbox.pst");
+                var eml = Path.Combine(_temp, "Picnic answer.eml");
+                var made = Exporter.Run(new List<ExportItem> { I(start, "Sent Items"), I(alone, "Inbox") }, new ExportOptions { Format = ExportFormat.Pst, Destination = sent }, null, default);
+                var made2 = Exporter.Run(new List<ExportItem> { I(reply, "Inbox") }, new ExportOptions { Format = ExportFormat.Pst, Destination = inbox }, null, default);
+                EmlWriter.Save(answer, eml);
+                Expect(made.Problems.Count == 0 && made2.Problems.Count == 0 && File.Exists(eml), "two PST files and an email made");
+                Expect(main.OpenFile(sent) && main.OpenFile(inbox) && main.OpenFile(eml), "all three opened");
+
+                main.GoTo(main.Files.First(f => f.Path == inbox));
+                await Wait(() => main.Rows.Any(r => r.Subject == reply.Subject), 30, "the reply listed");
+                await ShowRow(main, reply.Subject);
+                await main.ShowConversation(main.SelectedRows.Single());
+                Expect(main.ShowingConversation, "the conversation is shown");
+                Expect(main.Rows.Select(r => r.Subject).SequenceEqual(new[] { start.Subject, reply.Subject, answer.Subject }),
+                    "the three emails, oldest first, from both files and the .eml: " + string.Join(" | ", main.Rows.Select(r => r.Subject)));
+                Expect(main.SelectedRows.Single().Subject == reply.Subject, "the email asked about is selected");
+                Expect(main.ListTitle.Contains("Picnic on Sunday") && !main.ListTitle.Contains("RE:"), "titled with the subject: " + main.ListTitle);
+                Expect(main.StatusText.Contains("3"), "the number of emails and the dates: " + main.StatusText);
+                Expect(main.Rows.All(r => r.FolderName.Length > 0), "each says where it is");
+                await ShowRow(main, answer.Subject);
+                Screenshots.All("Whole conversation");
+
+                // Back to the folder shown before.
+                main.LeaveConversation();
+                await Wait(() => !main.ShowingConversation && main.CurrentFolder != null && main.Rows.Any(r => r.Subject == reply.Subject), 30, "the folder shown again");
+
+                // An email on its own says so.
+                main.GoTo(main.Files.First(f => f.Path == sent));
+                await Wait(() => main.Rows.Any(r => r.Subject == alone.Subject), 30, "the email on its own listed");
+                await ShowRow(main, alone.Subject);
+                await main.ShowConversation(main.SelectedRows.Single());
+                Expect(!main.ShowingConversation && main.StatusText.Contains("isn't part of a longer conversation"), "an email on its own: " + main.StatusText);
+
+                // Closing a file: what was found is forgotten, and the conversation is put together again without it.
+                main.CloseFile(main.Files.First(f => f.Path == eml));
+                main.GoTo(main.Files.First(f => f.Path == sent));
+                await Wait(() => main.Rows.Any(r => r.Subject == start.Subject), 30, "the first email listed");
+                await ShowRow(main, start.Subject);
+                await main.ShowConversation(main.SelectedRows.Single());
+                Expect(main.ShowingConversation && main.Rows.Count == 2, "two emails left once the .eml is closed, got " + main.Rows.Count);
+                main.CloseAll();
+            });
         }
 
         // ================================================================== helpers

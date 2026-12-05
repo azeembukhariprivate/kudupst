@@ -601,3 +601,17 @@ No duplicate emails in this file.	इस फ़ाइल में कोई ड
 {0} copies of {1} emails ({2}). The files aren't changed; copies can be left out when exporting.	{1} ईमेल की {0} प्रतियाँ ({2})। फ़ाइलें नहीं बदली जातीं; निर्यात करते समय प्रतियाँ छोड़ी जा सकती हैं।
 Copies of emails kept more than once in the open files	खुली फ़ाइलों में एक से ज़्यादा बार रखे गए ईमेल की प्रतियाँ
 Looks through every open file for emails kept more than once. Nothing is changed in the files.	एक से ज़्यादा बार रखे गए ईमेल के लिए हर खुली फ़ाइल देखता है। फ़ाइलों में कुछ नहीं बदला जाता।
+Back	वापस
+Go back to the list shown before	पहले दिखाई गई सूची पर वापस जाएँ
+This email isn't part of a longer conversation in the open files.	यह ईमेल खुली फ़ाइलों में किसी लंबी बातचीत का हिस्सा नहीं है।
+Conversation: {0}	बातचीत: {0}
+Conversation	बातचीत
+{0} emails in this conversation.	इस बातचीत में {0} ईमेल।
+{0} emails in this conversation, on {1}.	इस बातचीत में {0} ईमेल, {1} को।
+{0} emails in this conversation, from {1} to {2}.	इस बातचीत में {0} ईमेल, {1} से {2} तक।
+Putting the emails into conversations…	ईमेल को बातचीत में जोड़ा जा रहा है…
+Putting the emails into conversations… {0} of {1}	ईमेल को बातचीत में जोड़ा जा रहा है… {1} में से {0}
+Stopped putting the emails into conversations.	ईमेल को बातचीत में जोड़ना रोका गया।
+The conversations couldn't be put together: {0}	बातचीत नहीं जोड़ी जा सकी: {0}
+Stop putting the emails into conversations	ईमेल को बातचीत में जोड़ना रोकें
+Show the whole conversation	पूरी बातचीत दिखाएँ

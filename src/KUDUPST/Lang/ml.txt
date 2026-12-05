@@ -601,3 +601,17 @@ No duplicate emails in this file.	ഈ ഫയലിൽ ഡ്യൂപ്ലി�
 {0} copies of {1} emails ({2}). The files aren't changed; copies can be left out when exporting.	{1} ഇമെയിലുകളുടെ {0} പകർപ്പുകൾ ({2}). ഫയലുകൾ മാറ്റില്ല; എക്സ്പോർട്ട് ചെയ്യുമ്പോൾ പകർപ്പുകൾ ഒഴിവാക്കാം.
 Copies of emails kept more than once in the open files	തുറന്ന ഫയലുകളിൽ ഒന്നിലധികം തവണ സൂക്ഷിച്ച ഇമെയിലുകളുടെ പകർപ്പുകൾ
 Looks through every open file for emails kept more than once. Nothing is changed in the files.	ഒന്നിലധികം തവണ സൂക്ഷിച്ച ഇമെയിലുകൾക്കായി തുറന്ന ഓരോ ഫയലും നോക്കുന്നു. ഫയലുകളിൽ ഒന്നും മാറ്റില്ല.
+Back	തിരികെ
+Go back to the list shown before	മുമ്പ് കാണിച്ച പട്ടികയിലേക്ക് തിരികെ പോകുക
+This email isn't part of a longer conversation in the open files.	ഈ ഇമെയിൽ തുറന്നിരിക്കുന്ന ഫയലുകളിലെ ഒരു നീണ്ട സംഭാഷണത്തിന്റെ ഭാഗമല്ല.
+Conversation: {0}	സംഭാഷണം: {0}
+Conversation	സംഭാഷണം
+{0} emails in this conversation.	ഈ സംഭാഷണത്തിൽ {0} ഇമെയിലുകൾ.
+{0} emails in this conversation, on {1}.	ഈ സംഭാഷണത്തിൽ {0} ഇമെയിലുകൾ, {1}-ന്.
+{0} emails in this conversation, from {1} to {2}.	ഈ സംഭാഷണത്തിൽ {0} ഇമെയിലുകൾ, {1} മുതൽ {2} വരെ.
+Putting the emails into conversations…	ഇമെയിലുകൾ സംഭാഷണങ്ങളായി ചേർക്കുന്നു…
+Putting the emails into conversations… {0} of {1}	ഇമെയിലുകൾ സംഭാഷണങ്ങളായി ചേർക്കുന്നു… {1}-ൽ {0}
+Stopped putting the emails into conversations.	ഇമെയിലുകൾ സംഭാഷണങ്ങളായി ചേർക്കുന്നത് നിർത്തി.
+The conversations couldn't be put together: {0}	സംഭാഷണങ്ങൾ ചേർക്കാനായില്ല: {0}
+Stop putting the emails into conversations	ഇമെയിലുകൾ സംഭാഷണങ്ങളായി ചേർക്കുന്നത് നിർത്തുക
+Show the whole conversation	മുഴുവൻ സംഭാഷണവും കാണിക്കുക
