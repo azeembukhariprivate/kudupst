@@ -678,7 +678,7 @@ namespace Kudupst.Views
                 var sent = Path.Combine(_temp, "talk-sent.pst");
                 var inbox = Path.Combine(_temp, "talk-inbox.pst");
                 var eml = Path.Combine(_temp, "Picnic answer.eml");
-                var made = Exporter.Run(new List<ExportItem> { I(start, "Sent Items"), I(alone, "Inbox") }, new ExportOptions { Format = ExportFormat.Pst, Destination = sent }, null, default);
+                var made = Exporter.Run(new List<ExportItem> { I(start, "Inbox"), I(alone, "Inbox") }, new ExportOptions { Format = ExportFormat.Pst, Destination = sent }, null, default);
                 var made2 = Exporter.Run(new List<ExportItem> { I(reply, "Inbox") }, new ExportOptions { Format = ExportFormat.Pst, Destination = inbox }, null, default);
                 EmlWriter.Save(answer, eml);
                 Expect(made.Problems.Count == 0 && made2.Problems.Count == 0 && File.Exists(eml), "two PST files and an email made");
