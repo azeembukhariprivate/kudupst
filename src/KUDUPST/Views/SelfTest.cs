@@ -93,6 +93,7 @@ namespace Kudupst.Views
                 await ContactsAndCalendarRound(main);
                 await DeletedRound(main);
                 await PasswordRound(main);
+                await ScriptRound();
                 await SingleFilesRound(main);
                 await SeveralFilesRound(main);
                 await Step("Dark theme", async () =>
@@ -457,6 +458,32 @@ namespace Kudupst.Views
                 Expect(main.FolderRows.Count > 0, "its folders");
                 PasswordWindow.AutoAnswer = null;
                 await Task.Delay(100);
+            });
+        }
+
+        /// <summary>The commands for scripts, on the real sample files.</summary>
+        private static async Task ScriptRound()
+        {
+            await Step("Commands for scripts (kudupst --folders, --search, --export)", () =>
+            {
+                (int Code, string Output) Script(params string[] args)
+                {
+                    var output = new StringWriter();
+                    ScriptOutput.Capture = output;
+                    try { return (Commands.Run(args), output.ToString()); }
+                    finally { ScriptOutput.Capture = null; }
+                }
+                var folders = Script("--folders", Sample("enron.pst"));
+                Expect(folders.Code == 0 && folders.Output.Contains("In all: "), "the folders: " + folders.Output);
+                var search = Script("--search", Sample("enron.pst"), "enron", "--in", "from");
+                Expect(search.Code == 0 && search.Output.Contains("Found "), "found by sender: " + search.Output.Substring(Math.Max(0, search.Output.Length - 200)));
+                var to = Path.Combine(_temp, "script-export");
+                var export = Script("--export", Sample("example-2013.ost"), "--to", to);
+                Expect(export.Code == 0 && Directory.GetFiles(to, "*.eml", SearchOption.AllDirectories).Length > 0, "exported from an OST: " + export.Output);
+                var locked = Script("--folders", Sample("passworded.pst"));
+                Expect(locked.Code == ScriptExit.Failed && locked.Output.Contains("has a password"), "a file with a password is left to the window: " + locked.Output);
+                _log.AppendLine("      " + search.Output.Split('\n').LastOrDefault(l => l.StartsWith("Found ")));
+                return Task.CompletedTask;
             });
         }
 

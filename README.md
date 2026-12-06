@@ -44,6 +44,7 @@
   - **Contacts (.vcf)**: all the contacts in one vCard file, with their photos, for phones, Google Contacts, Apple Contacts, Thunderbird and Outlook. Contact groups are kept with their members.
   - **Contacts list (CSV)** with the columns Outlook and Google Contacts expect, ready to import.
   - **Calendar (.ics)**: all the appointments and meetings in one file for Google Calendar, Apple Calendar, Thunderbird or Outlook, keeping repeats (with skipped and moved times), reminders, attendees and time zones.
+- **For scripts**: `kudupst --search mail.pst invoice --after 2026-01-01` finds emails without opening a window, `--export` saves them (as .eml files, attachments, a list, contacts, the calendar or a new PST) and `--folders` lists what's inside (see [Command line](#command-line-for-scripts)).
 - **Password-protected PST files** ask for their password. If you've forgotten the password of your own file, KUDUPST can open it anyway (Outlook's password doesn't lock the emails themselves).
 - **Never changes your files**: everything is only read. The search index is kept in your own AppData folder, never next to the file.
 - **Open files your way**: drop them on the window, use Open or the recent files list, or (optional, chosen when installing or in Settings) right-click a file → *Open with KUDUPST*, or open it with a double-click.
@@ -60,6 +61,28 @@
 Requires Windows 10 or 11. Emails are shown with Microsoft Edge WebView2, which is part of Windows 10 and 11 (on older copies of Windows 10 it can be [installed for free from Microsoft](https://go.microsoft.com/fwlink/p/?LinkId=2124703); without it KUDUPST shows the emails' text).
 
 You can also open a file from a command line: `KUDUPST.exe mailbox.pst`.
+
+## Command line, for scripts
+
+`KUDUPST.com`, next to `KUDUPST.exe`, runs commands without opening a window, prints what it finds and ends with an
+exit code, so it works in batch files, PowerShell scripts and Task Scheduler. In a console, typing `kudupst` in its
+folder finds it first (installed: `"%LOCALAPPDATA%\Programs\KUDUPST\kudupst"`). Files are only ever read.
+
+```
+kudupst --folders mail.pst                                   the folders and how many items each holds
+kudupst --search mail.pst invoice march                      emails with both words, newest first
+kudupst --search mail.pst ann --in from --after 2026-01-01   by sender, from a day on
+kudupst --export mail.pst --to D:\Emails                     each item as an .eml file, in folders
+kudupst --export mail.pst --to D:\list.csv --as csv          a list of the emails for Excel
+kudupst --export mail.pst --to D:\Inbox.pst --as pst --folder Inbox --leave-out-duplicates
+kudupst --help                                               every option
+```
+
+`--as` can also be `attachments`, `vcf` or `contacts-csv` (the contacts) and `ics` (the calendar). The file can be a
+.pst, an .ost or a single .msg or .eml email; files with a password are left to the window. The exit code is 0 when it
+was done (for `--search`, when something was found), 1 when nothing was found or some items couldn't be read, 2 when the
+command line was wrong and 3 when it couldn't be done. What it prints is in English, whatever language KUDUPST is in, so
+scripts can read it.
 
 ## Privacy
 

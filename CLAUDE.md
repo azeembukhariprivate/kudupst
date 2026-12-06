@@ -107,6 +107,15 @@ The build fails when a copy differs from kudu-common. App-specific details go in
   list's right-click menu; the first time, every open file is looked through in the background (asked again, it stops),
   the map is forgotten when a file is opened or closed (`ForgetConversations`); the list shows it oldest first with
   "Back" (`LeaveConversation`: the search again, else the folder row selected).
+- Command line for scripts (1.9): `Core/Commands.cs` (`--folders <file>`; `--search <file> <words>` with `--in`,
+  `--after`/`--before` (yyyy-MM-dd), `--attachments`, `--folder`: each item read and checked with `OpenFiles.Matches`, so
+  no index is made; `--export <file> --to` with `--as` eml/attachments/csv/vcf/contacts-csv/ics/pst, `--folder`,
+  `--leave-out-duplicates`, through `Exporter.Run`; one-file kinds need a new name with the right ending, never the file
+  being read). `Items` gives a folder's items and those of the folders in it (`PathOf`: "Inbox/Projects"). Files with a
+  password are refused (no password on a command line). Exit 0 done/found, 1 nothing found or unreadable items, 2 wrong
+  command line, 3 couldn't. Built on the shared `ScriptArgs`/`ScriptOutput` (kudu-common's `Core/Scripting.cs`);
+  `Program.Main` runs it first. `cli/` is kudu-common's console helper, built in the workflow as `KUDUPST.com` and tried
+  from PowerShell and a batch file. Output stays in English.
 - Other languages (1.5): the shared `Lang`/`LangUi` (kudu-common) put each window into the chosen language as it's shown.
   The list rows (`Views/Rows.cs`) and the email header (`MailHtml`: labels, reminder times, contact and meeting rows)
   call `Lang.T` in code; export and search summaries are whole sentences. What goes into exported files for other programs

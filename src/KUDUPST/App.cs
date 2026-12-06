@@ -31,6 +31,9 @@ namespace Kudupst
                 return null;
             }
 
+            // Commands for scripts: no window (Core/Commands.cs; --help lists them).
+            if (Commands.IsScript(args)) return Commands.Run(args);
+
             var app = new App();
             if (Has("--self-test")) return app.RunSelfTest(Value("--samples"));
             if (Has("--register-shell") || Has("--register-open"))
