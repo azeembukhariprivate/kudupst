@@ -29,7 +29,7 @@ namespace Kudupst.Views
 
         /// <summary>The engine's folder (beside the search index, never beside the user's file).</summary>
         public static string DataFolder =>
-            Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "KUDUPST", "WebView2");
+            Portable.Place("WebView2"); // next to the app when portable
 
         /// <summary>True once WebView2's loader was found.</summary>
         private static bool _loaderSet;

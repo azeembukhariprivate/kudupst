@@ -56,7 +56,7 @@
 **[Download the installer](https://github.com/azeembukhariprivate/kudupst/releases/latest/download/KUDUPST-setup.exe)** (`KUDUPST-setup.exe`, always the latest version), or get any of these from the [Releases page](https://github.com/azeembukhariprivate/kudupst/releases/latest):
 
 - `KUDUPST-x.y.z-setup.exe` installs KUDUPST for your Windows account (no administrator rights needed to install).
-- `KUDUPST-x.y.z-portable.zip` runs without installing: unzip it anywhere and open `KUDUPST.exe`.
+- `KUDUPST-x.y.z-portable.zip` runs without installing: unzip it anywhere (a USB stick, say) and open `KUDUPST.exe`. It keeps its settings and everything it saves in a `Data` folder next to it, so nothing is left on the PC. The first time, it brings along the settings and files KUDUPST already has on that PC. (Delete `KUDUPST.portable` to have it use Windows' usual places instead.)
 
 Requires Windows 10 or 11. Emails are shown with Microsoft Edge WebView2, which is part of Windows 10 and 11 (on older copies of Windows 10 it can be [installed for free from Microsoft](https://go.microsoft.com/fwlink/p/?LinkId=2124703); without it KUDUPST shows the emails' text).
 

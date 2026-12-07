@@ -23,6 +23,7 @@ namespace Kudupst
         [STAThread]
         public static int Main(string[] args)
         {
+            Portable.Start(); // a portable copy keeps everything next to itself
             bool Has(string name) => args.Any(a => string.Equals(a, name, StringComparison.OrdinalIgnoreCase));
             string Value(string name)
             {

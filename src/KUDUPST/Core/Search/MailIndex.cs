@@ -386,7 +386,7 @@ namespace Kudupst.Core.Search
 
         /// <summary>Where every file's index is kept.</summary>
         public static string IndexRoot =>
-            System.IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "KUDUPST", "Index");
+            Portable.Place("Index"); // next to the app when portable
 
         /// <summary>The index of a file (made or carried on).</summary>
         public MailIndex(string sourcePath, string root = null)

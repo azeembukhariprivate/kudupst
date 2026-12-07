@@ -29,8 +29,11 @@ Part of the KUDU family of free, open-source (MIT) Windows apps by Azeem Bukhari
   `samples-cache`; never commit those files.
 - `KUDUPST.exe --self-test --samples <samples-cache>` drives the real app on Windows (GitHub Actions runs it after the
   tests, keeping screenshots of every window as a build download). Add a self-test step for new screens and features.
-- Settings live in `HKEY_CURRENT_USER\Software\KUDUPST`. The Inno Setup installer (`installer/KUDUPST.iss`) installs per
-  user, without administrator rights.
+- Settings live in `HKEY_CURRENT_USER\Software\KUDUPST`; a portable copy (1.10: `KUDUPST.portable` next to the exe, put
+  in the portable zip by the workflow) keeps them in `Data\settings.txt` and its files in `Data\` (shared
+  `Core/Portable.cs`: `SettingsStore`, `Portable.Place`; its first start brings this PC's settings and files, leaving
+  out `AppInfo.PortableLeaveOut`: the search index and the email viewer's working files, which are made again). The Inno
+  Setup installer (`installer/KUDUPST.iss`) installs per user, without administrator rights.
 
 ```
 dotnet run --project tests/KUDUPST.Tests -c Release
@@ -63,7 +66,8 @@ The build fails when a copy differs from kudu-common. App-specific details go in
 - Files are only ever read. Never write to a user's PST/OST/MSG/EML file (saving as PST makes a new file).
 - Emails are shown with WebView2 (`Views/MailView.cs`): scripts off, every request served by the app, internet content
   blocked until the user clicks "Show pictures". Keep it that way.
-- The search index (`Core/Search/MailIndex.cs`) lives in `%LocalAppData%\KUDUPST\Index`, never next to the user's file.
+- The search index (`Core/Search/MailIndex.cs`) lives in `%LocalAppData%\KUDUPST\Index` (`Data\Index` when portable),
+  never next to the user's file.
 - Password-protected PST files ask for the password; "Forgot the password?" opens the user's own file after a warning.
 - Contacts and calendar fields are Outlook "named properties": `Core/Pst/NameMap.cs` reads each file's name table (PST node
   0x61, the .msg `__nameid` storage). Readers: `Core/Mail/Contact.cs`, `Core/Mail/Appointment.cs` (repeat patterns, time zones);

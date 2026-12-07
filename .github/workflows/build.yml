@@ -135,7 +135,10 @@ jobs:
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Force artifacts | Out-Null
-          Compress-Archive -Path out/KUDUPST/* -DestinationPath "artifacts/KUDUPST-${{ steps.ver.outputs.version }}-portable.zip"
+          # The marker file makes the portable copy keep its settings and files in a Data folder beside it.
+          Copy-Item -Recurse out/KUDUPST "$env:RUNNER_TEMP/portable"
+          Set-Content "$env:RUNNER_TEMP/portable/KUDUPST.portable" "KUDUPST keeps its settings and files in the Data folder next to it. Delete this file to keep them in Windows' usual places instead."
+          Compress-Archive -Path "$env:RUNNER_TEMP/portable/*" -DestinationPath "artifacts/KUDUPST-${{ steps.ver.outputs.version }}-portable.zip"
 
       - name: Make installer
         shell: pwsh
