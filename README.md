@@ -118,3 +118,5 @@ they match.
 [MIT](LICENSE). See [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 
 KUDUPST is not affiliated with Microsoft. Outlook, Exchange and Windows are names of Microsoft Corporation.
+
+The names and logos aren't part of the licence: a changed copy needs a name and logo of its own. See [TRADEMARKS.md](TRADEMARKS.md).
